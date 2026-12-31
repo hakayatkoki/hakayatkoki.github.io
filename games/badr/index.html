@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a86c8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="بدر">
+<title>بدر ينوّر البحر · Badr Lights the Sea</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <section id="screen-title" class="screen active">
+    <div class="bg" data-bg="bg/title.jpg"></div>
+    <div class="rays"></div>
+    <div class="bubbles" id="bubbles"></div>
+    <div class="title-wrap">
+      <div class="badge" data-i18n="badge">لعبة للأطفال من ٤ إلى ٧ سنوات</div>
+      <div class="hero" id="hero"></div>
+      <h1 class="game-title">
+        <span class="t-ar">بدر ينوّر البحر</span>
+        <span class="t-en">Badr Lights the Sea</span>
+      </h1>
+      <p class="tagline" data-i18n="tagline">اسبح واجمع اللؤلؤ، وخُد بالك من الظلام</p>
+      <button class="btn btn-big btn-play" id="btn-play"><span class="ico">▶</span><span data-i18n="play">العب</span></button>
+      <button class="btn btn-ghost" id="btn-map-from-title" data-i18n="stages">المراحل</button>
+      <div class="row-toggles">
+        <button class="chip" id="btn-lang">English</button>
+        <button class="chip chip-ico" id="btn-mute" aria-label="sound"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-map" class="screen">
+    <div class="bg" data-bg="bg/02.jpg"></div>
+    <div class="rays"></div>
+    <div class="map-wrap">
+      <div class="map-head">
+        <button class="btn btn-round" id="btn-back-title">‹</button>
+        <h2 data-i18n="stages">المراحل</h2>
+        <button class="chip" id="btn-lang2">English</button>
+      </div>
+      <div id="stage-grid" class="stage-grid"></div>
+    </div>
+  </section>
+
+  <section id="screen-stage" class="screen">
+    <canvas id="game"></canvas>
+    <header id="hud">
+      <div class="hud-row">
+        <div class="hearts" id="hearts"></div>
+        <div class="hud-mid">
+          <div class="score" id="score">0</div>
+          <div class="combo hidden" id="combo" dir="ltr"></div>
+        </div>
+        <div class="hud-right">
+          <button class="chip small" id="btn-mute-stage" aria-label="sound"></button>
+          <button class="chip small hidden" id="btn-exit-fs" aria-label="exit fullscreen">⤡</button>
+          <button class="chip small" id="btn-quit" aria-label="close">✕</button>
+        </div>
+      </div>
+      <div class="progress"><div id="prog-fill"></div></div>
+      <div class="stage-tag" id="stage-tag"></div>
+    </header>
+    <div id="flash" class="flash"></div>
+    <div id="hint" class="hint"></div>
+  </section>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="card" id="card"></div>
+  </div>
+
+</div>
+<script>
+/* demo page: open in Arabic by default (the site is Arabic-facing).
+   Only seeds the default — if the visitor already picked a language,
+   the saved setting wins, and the language button still toggles. */
+try{if(!localStorage.getItem("badr2.settings")){localStorage.setItem("badr2.settings",JSON.stringify({lang:"ar"}));}}catch(e){}
+</script>
+<script src="game.js"></script>
+</body>
+</html>
