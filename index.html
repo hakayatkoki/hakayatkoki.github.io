@@ -387,5 +387,9 @@ document.addEventListener('DOMContentLoaded',function(){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeD();closeS();closeA()}});
 })();
 </script>
+<script>/* الفيديو بتبدأ أول فريم أسود: نبدأ من ٠٫٣ ثانية عشان مايبانش مربع أسود */
+(function(){var v=document.getElementById('whaleVideo');if(!v)return;
+v.addEventListener('loadedmetadata',function(){try{if(v.currentTime<0.05)v.currentTime=0.3;}catch(e){}},{once:true});})();
+</script>
 </body>
 </html>
