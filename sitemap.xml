@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://hakayatkoki.github.io/</loc></url>
+  <url><loc>https://hakayatkoki.github.io/books/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hakayatkoki.github.io/books/science-g1/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hakayatkoki.github.io/books/discovery-g1/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://hakayatkoki.github.io/phonics-grade1/</loc></url>
 <url><loc>https://hakayatkoki.github.io/jobboard/</loc></url>
 <url><loc>https://hakayatkoki.github.io/jobboard/buy/</loc></url>
