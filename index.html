@@ -39,8 +39,9 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 .hero{max-width:860px;margin:0 auto;padding:16px 16px 0}
 .heroart{display:block;width:100%;height:auto;margin-top:14px;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:0 auto 14px;background:#0b3f38}
 .player{position:relative;isolation:isolate;width:100%;max-width:none;margin:0 auto;background:#0b3f38;border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.player + .player{margin-top:14px}
 .hero video{display:block;margin:0 auto;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#0b3f38;border:0}
-@media (min-width:701px){.hero video{height:min(85vh,880px);width:auto;max-width:100%;position:relative;z-index:1}.player::before,.player::after{content:"";position:absolute;top:-40px;bottom:-40px;width:52%;background:url(/media/koky-ad-frame2.jpg) center/cover no-repeat;filter:blur(22px) saturate(.9) brightness(.7);z-index:0;pointer-events:none}.player::before{left:-40px}.player::after{right:-40px;transform:scaleX(-1)}.player{box-shadow:inset 0 0 90px 30px rgba(4,18,24,.6)}}
+@media (min-width:701px){.hero video{height:min(85vh,880px);width:auto;max-width:100%;position:relative;z-index:1}.player::before,.player::after{content:"";position:absolute;top:-40px;bottom:-40px;width:52%;background:center/cover no-repeat;filter:blur(22px) saturate(.9) brightness(.7);z-index:0;pointer-events:none}.player::before{left:-40px}.player::after{right:-40px;transform:scaleX(-1)}.player{box-shadow:inset 0 0 90px 30px rgba(4,18,24,.6)}.player.ad::before,.player.ad::after{background-image:url(/media/koky-ad-frame2.jpg)}.player.whale::before,.player.whale::after{background-image:url(/media/badr-hero-frame.jpg)}}
 @media (max-width:700px){.player{width:calc(100% + 32px);margin-inline:-16px;border-radius:0;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}}
 .unmute{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:#c8a24a;color:#123c46;font-family:inherit;font-size:17px;font-weight:800;padding:13px 22px;border-radius:999px;white-space:nowrap;border:2px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.45);cursor:pointer;z-index:3;animation:unpulse 1.9s ease-in-out infinite}
 .unmute[hidden]{display:none}
@@ -58,7 +59,7 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 </style>
 </head>
 <body>
-<div class="hero"><div class="player"><video id="heroVideo" src="/media/koky-ad.mp4" poster="/media/koky-ad-poster.jpg" autoplay muted loop playsinline preload="metadata" disablepictureinpicture aria-label="إعلان حكايات كوكي — ٣٠ ثانية"></video><button id="unmuteBtn" class="unmute" type="button" aria-label="شغّل صوت الفيديو">🔊 شغّل الصوت</button></div><img class="heroart" src="/media/book-cover-art.jpg" width="1499" height="1049" alt="حوت وأمه في بحر تتلألأ فيه قناديل البحر — غلاف كتاب حكايات كوكي" fetchpriority="high"></div>
+<div class="hero"><div class="player ad"><video id="adVideo" src="/media/koky-ad.mp4" poster="/media/koky-ad-poster.jpg" autoplay muted loop playsinline preload="metadata" disablepictureinpicture aria-label="إعلان حكايات كوكي — ٣٠ ثانية"></video><button class="unmute" type="button" aria-label="شغّل صوت الفيديو">🔊 شغّل الصوت</button></div><div class="player whale"><video id="whaleVideo" src="/media/badr-hero.mp4" poster="/media/badr-hero-poster.jpg" autoplay muted loop playsinline preload="metadata" disablepictureinpicture aria-label="بدر في البحر العميق — فيديو"></video><button class="unmute" type="button" aria-label="شغّل صوت الفيديو">🔊 شغّل الصوت</button></div><img class="heroart" src="/media/book-cover-art.jpg" width="1499" height="1049" alt="حوت وأمه في بحر تتلألأ فيه قناديل البحر — غلاف كتاب حكايات كوكي" fetchpriority="high"></div>
 <header><div class="wrap"><a class="brand" href="/">حكايات كوكي</a><nav><a href="/products/">المنتجات</a><a href="/packages/">الباقات</a><a href="/games/">الألعاب</a><a href="/blog/">المدونة</a><a href="/about/">عن المدونة</a></nav></div></header>
 <div class="marquee" role="region" aria-label="منتجات حكايات كوكي وأسعارها"><div class="mq-track"><a class="mq-item" href="/badr-bundle/">باقة بدر الكاملة <b>٢٤٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/sleep-stories/">قصص ما قبل النوم — ١٠ حكايات <b>١٩٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/badr-story/">بدر في البحر العميق — حكاية <b>١٤٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/reading-workbook/">مذكرة تأسيس القراءة والكتابة <b>١٢٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/badr-game/">بدر ينوّر البحر — لعبة <b>١٤٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/badr-pack-20/">حزمة أنشطة بدر ٢٠ صفحة <b>٩٩ ج.م</b></a><span class="mq-dot">✦</span><a class="mq-item" href="/badr-bundle/" tabindex="-1" aria-hidden="true">باقة بدر الكاملة <b>٢٤٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span><a class="mq-item" href="/sleep-stories/" tabindex="-1" aria-hidden="true">قصص ما قبل النوم — ١٠ حكايات <b>١٩٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span><a class="mq-item" href="/badr-story/" tabindex="-1" aria-hidden="true">بدر في البحر العميق — حكاية <b>١٤٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span><a class="mq-item" href="/reading-workbook/" tabindex="-1" aria-hidden="true">مذكرة تأسيس القراءة والكتابة <b>١٢٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span><a class="mq-item" href="/badr-game/" tabindex="-1" aria-hidden="true">بدر ينوّر البحر — لعبة <b>١٤٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span><a class="mq-item" href="/badr-pack-20/" tabindex="-1" aria-hidden="true">حزمة أنشطة بدر ٢٠ صفحة <b>٩٩ ج.م</b></a><span class="mq-dot" aria-hidden="true">✦</span></div></div>
 
@@ -155,18 +156,20 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 <script data-goatcounter="https://hakayatkoki.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
- var v=document.getElementById('heroVideo'); if(!v) return;
- var b=document.getElementById('unmuteBtn');
- function show(){ if(b) b.hidden=false; }
- function hide(){ if(b) b.hidden=true; }
- v.volume=1; v.muted=true;
- function go(){ var p=v.play(); if(p&&p.catch){ p.catch(function(){}); } show(); }
- go();
- v.addEventListener('loadeddata',go,{once:true});
- document.addEventListener('touchstart',go,{once:true,passive:true});
- document.addEventListener('click',function(e){ if(e.target===b) return; go(); },{once:true});
- v.addEventListener('volumechange',function(){ if(!v.muted && v.volume>0) hide(); else show(); });
- if(b) b.addEventListener('click',function(){ v.muted=false; v.volume=1; var p=v.play(); if(p&&p.catch) p.catch(function(){}); hide(); });
+  document.querySelectorAll('.player').forEach(function(pl){
+    var v=pl.querySelector('video'); if(!v) return;
+    var b=pl.querySelector('.unmute');
+    function show(){ if(b) b.hidden=false; }
+    function hide(){ if(b) b.hidden=true; }
+    v.volume=1; v.muted=true;
+    function go(){ var p=v.play(); if(p&&p.catch){ p.catch(function(){}); } show(); }
+    go();
+    v.addEventListener('loadeddata',go,{once:true});
+    document.addEventListener('touchstart',go,{once:true,passive:true});
+    document.addEventListener('click',function(e){ if(e.target===b) return; go(); },{once:true});
+    v.addEventListener('volumechange',function(){ if(!v.muted && v.volume>0) hide(); else show(); });
+    if(b) b.addEventListener('click',function(){ v.muted=false; v.volume=1; var p=v.play(); if(p&&p.catch) p.catch(function(){}); hide(); });
+  });
 });
 </script>
 </body>
