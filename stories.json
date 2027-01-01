@@ -1,0 +1,16 @@
+{
+  "updated": "2027-01-01",
+  "audio_dir": "/dl/sleep10-7ce57ecb/audio",
+  "stories": [
+    {"n":1,"title":"الحوت الصغير والضوء الذي في قاع البحر","cover":"/media/stories/01.jpg","cover_ready":true,"audio":"/dl/sleep10-7ce57ecb/audio/01.mp3","full":true,"len":"٣:٥٦","published":"2026-12-20"},
+    {"n":2,"title":"النجمة البحرية التي لم تجد مكانها","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/02.mp3","full":false,"len":"معاينة","published":null},
+    {"n":3,"title":"السلحفاة التي مشت على مهلها","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/03.mp3","full":false,"len":"معاينة","published":null},
+    {"n":4,"title":"قنديل البحر الذي خاف أن يلمع","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/04.mp3","full":false,"len":"معاينة","published":null},
+    {"n":5,"title":"النورس الذي انتظر الريح","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/05.mp3","full":false,"len":"معاينة","published":null},
+    {"n":6,"title":"السلطعون الذي أعطى صدفته","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/06.mp3","full":false,"len":"معاينة","published":null},
+    {"n":7,"title":"الصدفة التي حفظت همسة","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/07.mp3","full":false,"len":"معاينة","published":null},
+    {"n":8,"title":"حصاة بدر الصغيرة","cover":"/media/stories/08.jpg","cover_ready":true,"audio":"/dl/sleep10-7ce57ecb/audio/preview/08.mp3","full":false,"len":"معاينة","published":null},
+    {"n":9,"title":"بدر والسمكة التي تأخرت","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/09.mp3","full":false,"len":"معاينة","published":null},
+    {"n":10,"title":"الليلة التي نام فيها البحر","cover":"/covers/sleep-stories-page1.jpg","cover_ready":false,"audio":"/dl/sleep10-7ce57ecb/audio/preview/10.mp3","full":false,"len":"معاينة","published":null}
+  ]
+}
