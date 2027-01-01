@@ -45,8 +45,9 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 @keyframes unpulse{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.05)}}
 .thumb{display:block;width:100%;max-width:240px;margin:0 auto 12px;border-radius:12px;border:1px solid var(--line)}
 .marquee{background:#0b3f38;color:#fbf8f1;overflow:hidden;border-top:1px solid #0f6b5f;border-bottom:1px solid #0f6b5f}
-.mq-track{display:flex;align-items:center;width:max-content;direction:ltr;animation:mq 52s linear infinite}
-.marquee:hover .mq-track,.marquee:focus-within .mq-track{animation-play-state:paused}
+.mq-track{display:flex;align-items:center;width:max-content;direction:ltr;animation-name:mq;animation-duration:52s;animation-timing-function:linear;animation-iteration-count:infinite;animation-play-state:running;will-change:transform}
+@media (hover:hover) and (pointer:fine){.marquee:hover .mq-track{animation-play-state:paused}}
+.marquee:has(:focus-visible) .mq-track{animation-play-state:paused}
 .mq-item{display:inline-flex;align-items:center;padding:12px 20px;font-size:16.5px;font-weight:700;white-space:nowrap;color:#fbf8f1;text-decoration:none}
 .mq-item b{color:#e9d9a8;font-weight:800;margin-inline-start:6px}
 .mq-dot{color:#c8a24a;font-size:13px;opacity:.9;padding:0 2px}
