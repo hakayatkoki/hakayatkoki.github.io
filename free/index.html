@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ورقة تلوين مجانية للطباعة — بدر وأمه | حكايات كوكي</title>
-<meta name="description" content="ورقة تلوين مجانية من حكايات كوكي: صفحة A4 بخطوط سميكة للأطفال من ٤ سنين. حمّل الـPDF واطبعها لأولادك أو لفصلك — مجانًا، وإعادة البيع ممنوعة.">
+<title>مجاني — ملفات تعليمية وتلوين تتطبّع في البيت | حكايات كوكي</title>
+<meta name="description" content="ملفات مجانية من حكايات كوكي: كتاب تأسيس الحروف والصوت كامل، امتحان الترم ومفتاح الإجابة، ورقة تلوين، ونموذج قصة قبل النوم. تحميل مباشر PDF من غير تسجيل ولا إيميل.">
 <link rel="canonical" href="https://hakayatkoki.github.io/free/">
 <style>
 :root{--teal:#0f6b5f;--gold:#c8a24a;--ink:#221f1c;--paper:#fbf8f1;--line:#e4ddcf}
@@ -36,60 +36,203 @@ footer a{color:#e9d9a8;text-decoration:none}
 footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 .note{background:#fdf3d9;border:1px solid #eadcae;border-radius:12px;padding:12px 14px;font-size:15px}
 .cover{display:block;width:100%;max-width:560px;margin:0 auto 26px;border-radius:14px;border:1px solid var(--line);background:#fff}
+.hero{max-width:860px;margin:0 auto;padding:16px 16px 0}
+.heroart{display:block;width:100%;height:auto;margin-top:14px;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:0 auto 14px;background:#0b3f38}
+.player{position:relative;isolation:isolate;width:100%;max-width:none;margin:0 auto;background:#0b3f38;border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.player + .player{margin-top:14px}
+.hero video{display:block;margin:0 auto;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#0b3f38;border:0}
+@media (min-width:701px){.hero video{height:min(85vh,880px);width:auto;max-width:100%;position:relative;z-index:1}.player::before,.player::after{content:"";position:absolute;top:-40px;bottom:-40px;width:52%;background:center/cover no-repeat;filter:blur(22px) saturate(.9) brightness(.7);z-index:0;pointer-events:none}.player::before{left:-40px}.player::after{right:-40px;transform:scaleX(-1)}.player{box-shadow:inset 0 0 90px 30px rgba(4,18,24,.6)}.player.ad::before,.player.ad::after{background-image:url(/media/koky-ad-frame2.jpg)}.player.whale::before,.player.whale::after{background-image:url(/media/badr-hero-frame.jpg)}}
+@media (max-width:700px){.player{width:calc(100% + 32px);margin-inline:-16px;border-radius:0;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}}
+.unmute{position:static;display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:10px auto 12px;background:#c8a24a;color:#123c46;font-family:inherit;font-size:16px;font-weight:800;padding:11px 20px;border-radius:999px;white-space:nowrap;border:2px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.45);cursor:pointer;z-index:3;animation:unpulse 1.9s ease-in-out infinite}
+.unmute[hidden]{display:none}
+@keyframes unpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.player{display:flex;flex-direction:column}
 .thumb{display:block;width:100%;max-width:240px;margin:0 auto 12px;border-radius:12px;border:1px solid var(--line)}
+.marquee{background:#0b3f38;color:#fbf8f1;overflow:hidden;direction:ltr;border-top:1px solid #0f6b5f;border-bottom:1px solid #0f6b5f}
+.mq-track{display:flex;align-items:center;justify-content:flex-start;width:max-content;direction:ltr;animation-name:mq;animation-duration:52s;animation-timing-function:linear;animation-iteration-count:infinite;animation-play-state:running;will-change:transform}
+@media (hover:hover) and (pointer:fine){.marquee:hover .mq-track{animation-play-state:paused}}
+.marquee:has(:focus-visible) .mq-track{animation-play-state:paused}
+.mq-item{display:inline-flex;align-items:center;padding:12px 20px;font-size:16.5px;font-weight:700;white-space:nowrap;color:#fbf8f1;text-decoration:none}
+.mq-item b{color:#e9d9a8;font-weight:800;margin-inline-start:6px}
+.mq-dot{color:#c8a24a;font-size:13px;opacity:.9;padding:0 2px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.mq-track{animation:none}}
 
-.desk{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center;margin:18px 0 24px}
-.desk img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
-.desk .line{font-size:18px;font-weight:700;margin:0 0 12px}
-.desk .btn{margin:0 0 10px;display:block;text-align:center}
-@media(max-width:680px){.desk{grid-template-columns:1fr;gap:12px}}
+.site-head{position:sticky;top:0;z-index:60;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px;background:var(--teal);color:#fff;padding:8px 10px;border-bottom:1px solid #0a544a}
+.site-head .brand-c{color:#fff;text-decoration:none;font-weight:800;font-size:19px;text-align:center;letter-spacing:.2px}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:12px;background:transparent;color:#fff;font-size:20px;cursor:pointer;line-height:1}
+.ico:active{background:rgba(255,255,255,.16)}
+.head-actions{display:flex;gap:2px}
+.scrim{position:fixed;inset:0;background:rgba(10,20,18,.5);z-index:70}
+.drawer{position:fixed;top:0;right:0;left:auto;height:100vh;height:100dvh;width:82%;max-width:340px;background:var(--paper);z-index:80;transform:translateX(101%);transition:transform .22s ease;overflow-y:auto;box-shadow:-8px 0 30px rgba(0,0,0,.25);display:flex;flex-direction:column;text-align:right}
+.drawer.open{transform:none!important}
+.drawer-top{display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);font-weight:800;color:var(--teal)}
+.drawer-top .ico{color:var(--teal)}
+.drawer ul{list-style:none;margin:0;padding:6px 0}
+.drawer li a{display:block;padding:15px 18px;font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);text-align:right}
+.drawer li a:active{background:#f1ece0}
+.drawer-note{margin:auto 16px 20px;font-size:14px;color:#2b251f;line-height:1.7}
+.drawer-note a{color:#0f6b60;text-decoration:underline}
+.searchlay{position:fixed;inset:0;background:var(--paper);z-index:90;overflow-y:auto}
+.searchbox{position:sticky;top:0;display:flex;gap:8px;align-items:center;padding:10px;background:var(--teal)}
+.searchbox input::-webkit-search-cancel-button{-webkit-appearance:none}
+.searchbox input{flex:1;min-width:0;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px}
+.searchbox .ico{color:#fff}
+.results{padding:10px 12px 30px}
+.res{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.res img{width:62px;height:62px;object-fit:cover;border-radius:10px;border:1px solid var(--line);flex:0 0 auto}
+.res .rt,.res .rp{display:block}
+.res .rt{font-weight:700;font-size:16px;line-height:1.4}
+.res .rp{color:var(--teal);font-weight:800;font-size:15px;margin-top:2px}
+.empty{padding:26px 6px;color:#6b6257;text-align:center;line-height:1.8}
+[hidden]{display:none!important}
+.acctsheet{position:fixed;inset:0;background:rgba(10,20,18,.5);z-index:85;display:flex;align-items:flex-end}
+.acctcard{position:relative;background:var(--paper);width:100%;border-radius:18px 18px 0 0;padding:22px 18px 26px;text-align:center}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0 6px}
+.pgrid{align-items:stretch}
+.pgrid .card{margin:0;padding:10px;display:flex;flex-direction:column;height:100%}
+.pgrid .thumb{width:100%;max-width:100%;aspect-ratio:3/4;object-fit:contain;background:#fff;border-radius:10px;margin:0 0 8px}
+.pgrid .card h3{font-size:15px;line-height:1.4;margin:0 0 6px;min-height:2.8em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pgrid .card .price{font-size:15px;margin-bottom:6px}
+.pgrid .card p{font-size:13px;color:#6b6257;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.2em}
+.pgrid .card > p:last-of-type{margin-top:auto;display:block;min-height:0}
+.pgrid .card .btn{display:block;text-align:center;padding:9px 8px;font-size:14px;margin:0 0 6px}
+@media (min-width:700px){.pgrid{grid-template-columns:repeat(3,1fr)}}
 </style>
-<meta property="og:title" content="ورقة تلوين مجانية للطباعة — بدر وأمه | حكايات كوكي">
-<meta property="og:description" content="ورقة تلوين مجانية من حكايات كوكي: صفحة A4 بخطوط سميكة للأطفال من ٤ سنين. حمّل الـPDF واطبعها لأولادك أو لفصلك — مجانًا، وإعادة البيع ممنوعة.">
-<meta property="og:image" content="https://hakayatkoki.github.io/free/preview-1.png">
-<meta property="og:type" content="article">
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/">حكايات كوكي</a><nav><a href="/products/">المنتجات</a><a href="/packages/">الباقات</a><a href="/games/">الألعاب</a><a href="/blog/">المدونة</a><a href="/about/">عن المدونة</a></nav></div></header>
+<header class="site-head" id="siteHead">
+  <button class="ico" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="drawer">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="brand-c" href="/">حكايات كوكي</a>
+  <div class="head-actions">
+    <button class="ico" id="searchBtn" type="button" aria-label="ابحث في المنتجات">
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </button>
+    <button class="ico" id="acctBtn" type="button" aria-label="حسابي وطلباتي">
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
+    </button>
+  </div>
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<nav class="drawer" id="drawer" aria-label="أقسام الموقع" aria-hidden="true">
+  <div class="drawer-top"><button class="ico" id="closeDrawer" type="button" aria-label="اقفل القائمة">✕</button><span>الأقسام</span></div>
+  <ul>
+    <li><a href="/free/">مجاني</a></li>
+    <li><a href="/products/">المنتجات</a></li>
+    <li><a href="/packages/">الباقات</a></li>
+    <li><a href="/games/">الألعاب</a></li>
+    <li><a href="/blog/">المدونة</a></li>
+    <li><a href="/about/">عننا</a></li>
+    <li><a href="https://t.me/HakayatKokiOrdersBot">تواصل معنا</a></li>
+    <li><a href="#account" id="drawerAcct">حسابي</a></li>
+  </ul>
+  <p class="drawer-note">الطلب والدفع على تليجرام · <a href="https://t.me/HakayatKokiOrdersBot">t.me/HakayatKokiOrdersBot</a></p>
+</nav>
+<div class="searchlay" id="searchLay" hidden>
+  <div class="searchbox">
+    <input id="q" type="search" inputmode="search" placeholder="ابحث: تلوين، حروف، قصص، فونكس…" autocomplete="off" aria-label="ابحث في المنتجات">
+    <button class="ico" id="closeSearch" type="button" aria-label="اقفل البحث">✕</button>
+  </div>
+  <div class="results" id="results"></div>
+</div>
+<div class="acctsheet" id="acctSheet" hidden>
+  <div class="acctcard">
+    <button class="ico" id="closeAcct" type="button" aria-label="اقفل" style="position:absolute;inset-inline-start:10px;top:10px">✕</button>
+    <h3 style="margin:0 0 6px">حسابي وطلباتي</h3>
+    <p class="meta" style="margin:0 0 12px">مفيش حساب بكلمة سر. طلباتك وملفاتك بتوصلك على تليجرام، وبنرجع نلاقيها بالرقم اللي بعتّه.</p>
+    <a class="btn gold" href="https://t.me/HakayatKokiOrdersBot?start=k-orders">طلباتي على تليجرام</a>
+    <a class="btn" href="/packages/">شوف الباقات</a>
+  </div>
+</div>
 <main>
-<h1>ورقة تلوين مجانية للطباعة — «بدر وأمه»</h1>
-
-<section class="desk">
-<img src="/media/badr-sheet-desk.jpg" alt="ورقة تلوين بدر مطبوعة على مكتب وبجوارها ألوان خشبية ورسومات ملوّنة" width="800" height="489">
-<div>
-<p class="line">دي الورقة وهي مطبوعة على المكتب، نفس اللي طفلك هيستلمها.</p>
-<a class="btn" href="/free/badr-colouring-sheet.pdf" download>حمّل الورقة PDF مجانًا</a>
-<a class="btn gold" href="/packages/">شوف حزمة الأنشطة كاملة</a>
-</div>
-</section>
-<div class="card" style="text-align:center">
-<h2 style="margin-bottom:6px">الورقة دي مجانية</h2>
-<p>اطبعها كما تشاء لأولادك، أو لفصلك، أو للمكتبة عندك. حمّلها PDF وشاركها مع أي مدرسة أو حضانة — <strong>إعادة البيع ممنوعة</strong>.</p>
-<p class="meta">ملف PDF واحد · مقاس A4 · جاهز للطباعة في البيت أو المدرسة</p>
+<h1>مجاني — ملفات تتطبّع في البيت</h1>
+<p style="font-size:18px;margin-top:0">كل الملفات هنا مجانية بالكامل: تحميل مباشر PDF، من غير تسجيل ولا إيميل ولا دفع. اطبعها لأولادك أو لفصلك كما تشاء — إعادة البيع ممنوعة.</p>
+<div class="pgrid">
+<div class="card">
+<img class="thumb" src="/covers/phonics-grade1-cover.png" alt="غلاف كتاب تأسيس الحروف والصوت للصف الأول" loading="lazy"><h3>تأسيس الحروف والصوت — الصف الأول (الكتاب كامل)</h3>
+<div class="price">مجانًا</div>
+<p>كتاب ٤٤ صفحة: سبع وحدات للحروف القصيرة a e i o u ثم ch و sh، صفحات قراءة وأفعال ومراجعة، وشهادة.</p>
+<p><a class="btn gold" href="/free/phonics-grade1-book.pdf" download>حمّل PDF مجانًا</a></p>
 </div>
 
+<div class="card">
+<img class="thumb" src="/free/test-p1.png" alt="الصفحة الأولى من امتحان الترم — ٦٠ درجة" loading="lazy"><h3>امتحان الترم — ٦٠ درجة</h3>
+<div class="price">مجانًا</div>
+<p>امتحان ٥ صفحات على نفس منهج الكتاب، جاهز للطباعة في البيت أو الفصل.</p>
+<p><a class="btn gold" href="/free/phonics-grade1-term-test.pdf" download>حمّل PDF مجانًا</a></p>
+</div>
 
+<div class="card">
+<img class="thumb" src="/free/key-p1.png" alt="الصفحة الأولى من مفتاح الإجابة" loading="lazy"><h3>مفتاح الإجابة</h3>
+<div class="price">مجانًا</div>
+<p>صفحة واحدة فيها إجابات الامتحان كلها، عشان تصحّح بسرعة.</p>
+<p><a class="btn gold" href="/free/phonics-grade1-answer-key.pdf" download>حمّل PDF مجانًا</a></p>
+</div>
 
-
-<p style="text-align:center"><img src="/free/preview-1.png" alt="ورقة تلوين مجانية للأطفال: بدر وأمه في البحر — قابلة للطباعة A4" width="909" height="1287" style="max-width:380px;width:100%;height:auto;border:1px solid #e4ddcf;border-radius:12px;background:#fff"></p>
-<h2>إيه اللي في الورقة؟</h2>
-<p>صفحة واحدة بخطوط سميكة مناسبة لإيد الأطفال من ٤ سنين: بدر وأمه في البحر، سمكة ونجمة بحر يتلوّنوا، ومربّع كبير الطفل يرسم فيه مخلوق من البحر بتاعه. الورقة عربي وإنجليزي في نفس الصفحة.</p>
-
-<h2>لمين الورقة دي؟</h2>
-<ul>
-<li><strong>لولي الأمر:</strong> نشاط هادي عشر دقايق من غير شاشة.</li>
-<li><strong>للحضانة والمدرسة:</strong> اطبعها لعدد الأطفال عندك — مسموح، ومجاني.</li>
-<li><strong>للمكتبة أو النشاط الصيفي:</strong> ورقة جاهزة تتوزّع على الأطفال في أي وقت.</li>
-</ul>
-
-<h2>عايز نشاط أكتر؟</h2>
-<p>الورقة دي صفحة من «حزمة أنشطة بدر» في البحر العميق. الكتاب الكامل فيه ٢٦ صفحة و٢٤ رسمة بنفس الخطوط: <a href="/coloring-book/">كتب تلوين للاطفال PDF — ١١٩ جنيه</a>. ولو عايز حزمة أنشطة كاملة بحروف وأرقام وجمع: <a href="/packages/">الباقات والمنتجات</a>.</p>
-<p style="text-align:center;margin:26px 0"><a class="btn" href="/packages/">كل الباقات في صفحة واحدة</a></p>
+</div>
+<div class="note"><strong>التحميل مباشر:</strong> مفيش حساب ولا كلمة سر. الملفات للاستخدام الشخصي والمدرسي، وإعادة بيعها ممنوعة.<br>لو عايز الحزمة الكاملة بأنشطة وألعاب أكتر: <a href="/packages/">شوف الباقات</a>.</div>
+<p><a class="btn" href="/products/">كل المنتجات</a><a class="btn" href="/packages/">الباقات والتوفير</a></p>
 </main>
 <footer><div class="wrap">
 <div><strong>حكايات كوكي</strong><br>قصص وأنشطة وألعاب للأطفال — ملفات PDF تتطبع في البيت.</div>
 <div>الطلب على تليجرام: <a href="https://t.me/HakayatKokiOrdersBot">@HakayatKokiOrdersBot</a><br>الدفع فودافون كاش بعد تأكيد الطلب.</div>
 <div>لو الطلب ماوصلش أو فيه مشكلة: <a href="/guarantee-faq/">الضمان والتسليم والأسئلة الشائعة</a></div>
 </div></footer>
+<script data-goatcounter="https://hakayatkoki.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.player').forEach(function(pl){
+    var v=pl.querySelector('video'); if(!v) return;
+    var b=pl.querySelector('.unmute');
+    function show(){ if(b) b.hidden=false; }
+    function hide(){ if(b) b.hidden=true; }
+    v.volume=1; v.muted=true;
+    function go(){ var p=v.play(); if(p&&p.catch){ p.catch(function(){}); } show(); }
+    go();
+    v.addEventListener('loadeddata',go,{once:true});
+    document.addEventListener('touchstart',go,{once:true,passive:true});
+    document.addEventListener('click',function(e){ if(e.target===b) return; go(); },{once:true});
+    v.addEventListener('volumechange',function(){ if(!v.muted && v.volume>0) hide(); else show(); });
+    if(b) b.addEventListener('click',function(){ v.muted=false; v.volume=1; var p=v.play(); if(p&&p.catch) p.catch(function(){}); hide(); });
+  });
+});
+</script>
+<script type="application/json" id="pindex">[{"c": "/covers/phonics-grade1-cover.png", "u": "/phonics-grade1/", "t": "تأسيس الحروف والصوت — الصف الأول (كتاب + امتحان)", "p": "١٤٩ ج.م", "k": "فونكس صوت حروف انجليزي الصف الأول امتحان تأسيس"}, {"c": "/covers/badr-pack-20.jpg", "u": "/badr-pack-20/", "t": "حزمة أنشطة بدر — ٢٠ صفحة", "p": "٩٩ ج.م", "k": "أنشطة بدر حزمة أوراق عمل تلوين"}, {"c": "/covers/badr-pack-6-9.png", "u": "/badr-pack-6-9/", "t": "حزمة أنشطة بدر ٦–٩ سنين — ١٨ صفحة", "p": "٩٩ ج.م", "k": "أنشطة بدر ٦ ٩ سنين أوراق عمل"}, {"c": "/covers/reading-workbook.png", "u": "/reading-workbook/", "t": "مذكرة تأسيس القراءة والكتابة — ٣٦ صفحة", "p": "١٢٩ ج.م", "k": "قراءة كتابة تأسيس مذكرة حروف"}, {"c": "/covers/coloring-book.png", "u": "/coloring-book/", "t": "كتب تلوين أطفال pdf — ٢٦ صفحة", "p": "١١٩ ج.م", "k": "تلوين رسم أطفال كتب"}, {"c": "/covers/horofi.jpg", "u": "/horofi/", "t": "حروفي الأولى — ٣٣ صفحة", "p": "١٤٩ ج.م", "k": "حروفي الحروف العربية دفتر كتابة"}, {"c": "/covers/badr-game.png", "u": "/badr-game/", "t": "بدر ينوّر البحر — ١٨ مرحلة", "p": "١٤٩ ج.م", "k": "لعبة بازل بدر ألعاب"}, {"c": "/covers/badr-story.jpg", "u": "/badr-story/", "t": "بدر في البحر العميق — حكاية PDF وصوت", "p": "١٤٩ ج.م", "k": "قصة حكاية بدر البحر صوت"}, {"c": "/covers/edu-bundle.png", "u": "/edu-bundle/", "t": "الباقة التعليمية: الدفتر + اللعبة", "p": "٢٤٩ بدل ٢٩٨ ج.م", "k": "باقة تعليمية حروفي لعبة"}, {"c": "/covers/koki-bundle.png", "u": "/koki-bundle/", "t": "باقة كوكي الكاملة — ٨٢ صفحة", "p": "٢٩٩ بدل ٣٤٧ ج.م", "k": "باقة كوكي كاملة كل المنتجات"}, {"c": "/covers/badr-bundle.jpg", "u": "/badr-bundle/", "t": "باقة بدر الكاملة — ٤ منتجات", "p": "٢٤٩ بدل ٥٤٦ ج.م", "k": "باقة بدر كاملة قصة لعبة أنشطة"}, {"c": "/covers/menu-templates.png", "u": "/menu-templates/", "t": "حزمة قوالب منيو ولوجو عربي — ١٠ صفحات", "p": "١٤٩ ج.م", "k": "قوالب منيو لوجو تصميم مطعم"}, {"c": "/covers/free-coloring.jpg", "u": "/free-coloring/", "t": "ورقة تلوين مجانية PDF", "p": "مجانًا", "k": "تلوين مجاني ورقة"}]</script>
+<script>
+(function(){
+  var head=document.getElementById('siteHead'),dr=document.getElementById('drawer'),sc=document.getElementById('scrim');
+  function openD(){dr.classList.add('open');dr.setAttribute('aria-hidden','false');sc.hidden=false;document.getElementById('menuBtn').setAttribute('aria-expanded','true');document.body.style.overflow='hidden'}
+  function closeD(){dr.classList.remove('open');dr.setAttribute('aria-hidden','true');sc.hidden=true;document.getElementById('menuBtn').setAttribute('aria-expanded','false');document.body.style.overflow=''}
+  document.getElementById('menuBtn').onclick=openD;
+  document.getElementById('closeDrawer').onclick=closeD;sc.onclick=closeD;
+  dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeD)});
+  var lay=document.getElementById('searchLay'),q=document.getElementById('q'),res=document.getElementById('results');
+  var IDX=JSON.parse(document.getElementById('pindex').textContent);
+  function esc(t){return t.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function render(v){
+    v=(v||'').trim();
+    if(!v){res.innerHTML='<p class="empty">اكتب اسم حاجة: تلوين، حروف، قصص، لعبة، فونكس…</p>';return}
+    var t=v.toLowerCase();
+    var hits=IDX.filter(function(x){return (x.t+' '+x.k).toLowerCase().indexOf(t)>-1});
+    if(!hits.length){res.innerHTML='<p class="empty">مفيش نتيجة لـ «'+esc(v)+'».<br>جرّب كلمة تانية زي: تلوين، حروف، قصص، لعبة.</p>';return}
+    res.innerHTML=hits.map(function(x){return '<a class="res" href="'+x.u+'"><img src="'+x.c+'" alt="" loading="lazy"><span><span class="rt">'+esc(x.t)+'</span><span class="rp">'+esc(x.p)+'</span></span></a>'}).join('');
+  }
+  function openS(){lay.hidden=false;document.body.style.overflow='hidden';q.value='';render('');setTimeout(function(){q.focus()},60)}
+  function closeS(){lay.hidden=true;document.body.style.overflow=''}
+  document.getElementById('searchBtn').onclick=openS;
+  document.getElementById('closeSearch').onclick=closeS;
+  q.addEventListener('input',function(){render(q.value)});
+  var acct=document.getElementById('acctSheet');
+  function openA(){acct.hidden=false;document.body.style.overflow='hidden'}
+  function closeA(){acct.hidden=true;document.body.style.overflow=''}
+  document.getElementById('acctBtn').onclick=openA;
+  document.getElementById('drawerAcct').onclick=function(e){e.preventDefault();closeD();openA()};
+  document.getElementById('closeAcct').onclick=closeA;
+  acct.addEventListener('click',function(e){if(e.target===acct)closeA()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeD();closeS();closeA()}});
+})();
+</script>
 </body>
 </html>
