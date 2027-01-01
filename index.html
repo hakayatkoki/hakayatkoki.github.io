@@ -63,7 +63,7 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 .ico:active{background:rgba(255,255,255,.16)}
 .head-actions{display:flex;gap:2px}
 .scrim{position:fixed;inset:0;background:rgba(10,20,18,.5);z-index:70}
-.drawer{position:fixed;top:0;inset-inline-end:0;height:100%;width:82%;max-width:340px;background:var(--paper);z-index:80;transform:translateX(105%);transition:transform .22s ease;overflow-y:auto;box-shadow:-8px 0 30px rgba(0,0,0,.25);display:flex;flex-direction:column}
+.drawer{position:fixed;top:0;inset-inline-end:0;height:100vh;height:100dvh;width:82%;max-width:340px;background:var(--paper);z-index:80;transform:translateX(105%);transition:transform .22s ease;overflow-y:auto;box-shadow:-8px 0 30px rgba(0,0,0,.25);display:flex;flex-direction:column}
 html[dir="rtl"] .drawer{transform:translateX(-105%)}
 .drawer.open{transform:translateX(0)!important}
 .drawer-top{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line);font-weight:800;color:var(--teal)}
@@ -71,14 +71,16 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
 .drawer ul{list-style:none;margin:0;padding:6px 0}
 .drawer li a{display:block;padding:15px 18px;font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
 .drawer li a:active{background:#f1ece0}
-.drawer-note{margin:auto 16px 20px;font-size:13px;color:#6b6257;line-height:1.7}
+.drawer-note{margin:auto 16px 20px;font-size:13px;color:#3c352d;line-height:1.7}
 .searchlay{position:fixed;inset:0;background:var(--paper);z-index:90;overflow-y:auto}
 .searchbox{position:sticky;top:0;display:flex;gap:8px;align-items:center;padding:10px;background:var(--teal)}
+.searchbox input::-webkit-search-cancel-button{-webkit-appearance:none}
 .searchbox input{flex:1;min-width:0;border:0;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px}
 .searchbox .ico{color:#fff}
 .results{padding:10px 12px 30px}
 .res{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .res img{width:62px;height:62px;object-fit:cover;border-radius:10px;border:1px solid var(--line);flex:0 0 auto}
+.res .rt,.res .rp{display:block}
 .res .rt{font-weight:700;font-size:16px;line-height:1.4}
 .res .rp{color:var(--teal);font-weight:800;font-size:15px;margin-top:2px}
 .empty{padding:26px 6px;color:#6b6257;text-align:center;line-height:1.8}
