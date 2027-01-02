@@ -1,5 +1,5 @@
 {
- "count": 47,
+ "count": 46,
  "products": [
   {
    "url": "/free/clock-g1/",
@@ -643,12 +643,19 @@
    "name": "باقة الصف الأول — العلوم + اكتشف + العربي",
    "price": "349 بدل 447 ج.م",
    "price_num": 349,
-   "bot_code": "k-bundle-g1",
+   "bot_code": "k-grade1-bundle",
    "bot_id": null,
    "cover": "/covers/book3d-grade1-bundle.jpg",
    "card": "/covers/book3d-grade1-bundle.jpg",
    "section": "الباقات",
-   "channel": "both"
+   "channel": "both",
+   "id": null,
+   "files": [
+    "hakayat-koki-science-g1-ce138f1e.pdf",
+    "hakayat-koki-discover-g1-896db9bd.pdf",
+    "hakayat-koki-arabic-g1-27ca963c.pdf"
+   ],
+   "file": null
   }
  ]
 }
