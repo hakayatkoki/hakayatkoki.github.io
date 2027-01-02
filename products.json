@@ -1,0 +1,235 @@
+{
+ "count": 23,
+ "products": [
+  {
+   "url": "/free/clock-g1/",
+   "name": "الساعة — الصف الأول (كتاب الوقت كامل)",
+   "price": "مجانًا",
+   "cover": "/covers/clock-g1.jpg",
+   "bot_id": "4",
+   "bot_code": "k-clock",
+   "bot_name": "كتاب الساعة — الصف الأول (٤٤ صفحة)",
+   "bot_price": "0"
+  },
+  {
+   "url": "/books/clock-g1/",
+   "name": "Telling Time — كتاب الوقت بالإنجليزي",
+   "price": "50 ج.م",
+   "cover": "/covers/clock-en.jpg",
+   "bot_id": "5",
+   "bot_code": "k-clock-en",
+   "bot_name": "كتاب الساعة بالإنجليزي — الصف الأول (٤٤ صفحة)",
+   "bot_price": "50"
+  },
+  {
+   "url": "/phonics-grade1/",
+   "name": "تأسيس الحروف والصوت — الصف الأول (كتاب + امتحان)",
+   "price": "مجانًا",
+   "cover": "/covers/phonics-grade1-cover.png",
+   "bot_id": "22",
+   "bot_code": "k-phonics",
+   "bot_name": "الصوتيات — مجانًا",
+   "bot_price": "0"
+  },
+  {
+   "url": "/badr-pack-20/",
+   "name": "حزمة أنشطة بدر — 20 صفحة",
+   "price": "99 ج.م",
+   "cover": "/covers/badr-pack-20.jpg",
+   "bot_id": "17",
+   "bot_code": "k-pack",
+   "bot_name": "حزمة أنشطة بدر ٤ لـ٧ سنين (٢٠ صفحة)",
+   "bot_price": 99
+  },
+  {
+   "url": "/badr-pack-6-9/",
+   "name": "حزمة أنشطة بدر 6–9 سنين — 18 صفحة",
+   "price": "99 ج.م",
+   "cover": "/covers/badr-pack-6-9.png",
+   "bot_id": "18",
+   "bot_code": "k-pack-69",
+   "bot_name": "حزمة أنشطة بدر ٦ لـ٩ سنين (١٨ صفحة)",
+   "bot_price": 99
+  },
+  {
+   "url": "/reading-workbook/",
+   "name": "مذكرة تأسيس القراءة والكتابة — 36 صفحة",
+   "price": "129 ج.م",
+   "cover": "/covers/reading-workbook.png",
+   "bot_id": "14",
+   "bot_code": "k-reading",
+   "bot_name": "مذكرة تأسيس القراءة والكتابة (٣٦ صفحة)",
+   "bot_price": 129
+  },
+  {
+   "url": "/coloring-book/",
+   "name": "كتب تلوين أطفال pdf — 26 صفحة",
+   "price": "119 ج.م",
+   "cover": "/covers/coloring-book.png",
+   "bot_id": "15",
+   "bot_code": "k-coloring",
+   "bot_name": "كتاب تلوين للأطفال (٢٦ صفحة، ٢٤ رسمة)",
+   "bot_price": 119
+  },
+  {
+   "url": "/horofi/",
+   "name": "حروفي الأولى — 33 صفحة",
+   "price": "149 ج.م",
+   "cover": "/covers/horofi.jpg",
+   "bot_id": "13",
+   "bot_code": "k-workbook",
+   "bot_name": "حروفي الأولى، الدفتر الكامل (33 صفحة)",
+   "bot_price": "149"
+  },
+  {
+   "url": "/badr-game/",
+   "name": "بدر ينوّر البحر — 18 مرحلة",
+   "price": "149 ج.م",
+   "cover": "/covers/badr-game.png",
+   "bot_id": "19",
+   "bot_code": "k-game",
+   "bot_name": "بدر ينوّر البحر",
+   "bot_price": "149"
+  },
+  {
+   "url": "/badr-story/",
+   "name": "بدر في البحر العميق — حكاية PDF وصوت",
+   "price": "149 ج.م",
+   "cover": "/covers/badr-story.jpg",
+   "bot_id": "16",
+   "bot_code": "k-story",
+   "bot_name": "بدر في البحر العميق، الحكاية",
+   "bot_price": "149"
+  },
+  {
+   "url": "/edu-bundle/",
+   "name": "الباقة التعليمية: الدفتر + اللعبة",
+   "price": "249 بدل 298 ج.م",
+   "cover": "/covers/edu-bundle.png",
+   "bot_id": "11",
+   "bot_code": "k-edu-249",
+   "bot_name": "الباقة التعليمية، حروفي الأولى ولعبة بدر",
+   "bot_price": 249
+  },
+  {
+   "url": "/koki-bundle/",
+   "name": "باقة كوكي الكاملة — 82 صفحة",
+   "price": "299 بدل 347 ج.م",
+   "cover": "/covers/koki-bundle.png",
+   "bot_id": "10",
+   "bot_code": "k-bundle-299",
+   "bot_name": "باقة كوكي الكاملة، المذكرة والتلوين وحزمة الأنشطة",
+   "bot_price": 299
+  },
+  {
+   "url": "/badr-bundle/",
+   "name": "باقة بدر الكاملة — 4 منتجات",
+   "price": "249 بدل 546 ج.م",
+   "cover": "/covers/badr-bundle.jpg",
+   "bot_id": "9",
+   "bot_code": "k-bundle",
+   "bot_name": "باقة بدر الكاملة، لعبة وحكاية وأنشطة وكراسة",
+   "bot_price": "249"
+  },
+  {
+   "url": "/menu-templates/",
+   "name": "حزمة قوالب منيو ولوجو عربي — 10 صفحات",
+   "price": "149 ج.م",
+   "cover": "/covers/menu-templates.png",
+   "bot_id": "20",
+   "bot_code": "k-menu-149",
+   "bot_name": "قوالب منيو ولوجو عربي",
+   "bot_price": "149"
+  },
+  {
+   "url": "/free-coloring/",
+   "name": "ورقة تلوين مجانية PDF",
+   "price": "مجانًا",
+   "cover": "/covers/free-coloring.jpg",
+   "bot_id": "21",
+   "bot_code": "k-free",
+   "bot_name": "ورقة تلوين مجانية",
+   "bot_price": "0"
+  },
+  {
+   "url": "/books/english-g1/",
+   "name": "الإنجليزي — الصف الأول، كتاب واحد (English 1)",
+   "price": "50 ج.م",
+   "cover": "/covers/english-g1.jpg",
+   "bot_id": "6",
+   "bot_code": "k-english",
+   "bot_name": "كتاب الإنجليزي — الصف الأول (٤٣ صفحة)",
+   "bot_price": "50"
+  },
+  {
+   "url": "/books/german-g1/",
+   "name": "الألماني — الصف الأول، كتاب واحد (Deutsch 1)",
+   "price": "50 ج.م",
+   "cover": "/covers/german-g1.jpg",
+   "bot_id": "7",
+   "bot_code": "k-german",
+   "bot_name": "كتاب الألماني — الصف الأول (٤٣ صفحة)",
+   "bot_price": "50"
+  },
+  {
+   "url": "/books/french-g1/",
+   "name": "الفرنسي — الصف الأول، كتاب واحد (Français 1)",
+   "price": "50 ج.م",
+   "cover": "/covers/french-g1.jpg",
+   "bot_id": "8",
+   "bot_code": "k-french",
+   "bot_name": "كتاب الفرنسي — الصف الأول (٤٣ صفحة)",
+   "bot_price": "50"
+  },
+  {
+   "url": "/books/arabic-g1/",
+   "name": "العربي — تأسيس الصف الأول، كتاب واحد",
+   "price": "50 ج.م",
+   "cover": "/covers/arabic-g1.jpg",
+   "bot_id": "3",
+   "bot_code": "k-arabic",
+   "bot_name": "كتاب العربي — تأسيس الصف الأول (٤٤ صفحة)",
+   "bot_price": "50"
+  },
+  {
+   "url": "/books/science-g1/",
+   "name": "العلوم — الصف الأول — عالمي وأنا أستكشفه",
+   "price": "149 ج.م",
+   "cover": "/covers/science-g1.jpg",
+   "bot_id": "1",
+   "bot_code": "k-science",
+   "bot_name": "كتاب العلوم — الصف الأول (٤٤ صفحة)",
+   "bot_price": "149"
+  },
+  {
+   "url": "/books/discovery-g1/",
+   "name": "اكتشف — الصف الأول — أنا والعالم من حولي",
+   "price": "149 ج.م",
+   "cover": "/covers/discovery-g1.jpg",
+   "bot_id": "2",
+   "bot_code": "k-discovery",
+   "bot_name": "كتاب اكتشف — الصف الأول (٤٤ صفحة)",
+   "bot_price": "149"
+  },
+  {
+   "url": "/books/tawleel-huruf/",
+   "name": "تلوين الحروف — كتاب تلوين عربي للأطفال (PDF، 28 صفحة تلوين)",
+   "price": "مجاني",
+   "cover": "/covers/tawleel-huruf.jpg",
+   "bot_id": "149",
+   "bot_code": "k-letters-coloring",
+   "bot_name": "تلوين الحروف — كتاب تلوين عربي للأطفال (28 صفحة تلوين)",
+   "bot_price": "0"
+  },
+  {
+   "url": "/books/tawleel-arqam/",
+   "name": "تلوين الأرقام والعد — كتاب تلوين مجاني (PDF، 10 صفحات تلوين)",
+   "price": "مجاني",
+   "cover": "/covers/tawleel-arqam.jpg",
+   "bot_id": "150",
+   "bot_code": "k-arqam-coloring",
+   "bot_name": "تلوين الأرقام والعد — كتاب تلوين مجاني (10 صفحات تلوين)",
+   "bot_price": "0"
+  }
+ ]
+}
