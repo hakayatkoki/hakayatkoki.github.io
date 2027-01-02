@@ -28,10 +28,10 @@ h2{font-size:22px;margin:1.4em 0 .4em;color:#124}
 p{margin:.7em 0}
 img{max-width:100%;height:auto}
 .lead{color:#4a453d;font-size:17px}
-.grid{display:grid;grid-template-columns:1fr;gap:18px;margin:22px 0 8px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px;margin:22px 0 8px}
 @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
-.game{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.game img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;object-position:center;background:#0a86c8}
+a.game{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.game img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center;background:#0a86c8}
 .game .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .game h2{font-size:20px;margin:0}
 .game .desc{margin:0;color:#4a453d;font-size:15.5px}
@@ -62,86 +62,86 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 <p class="lead">ألعاب أطفال من صنعنا، بتشتغل في المتصفح على الموبايل والتابلت والكمبيوتر — من غير تحميل ولا تثبيت. مفيش إعلانات، ومفيش مشتريات جوه اللعبة.</p>
 
 <div class="grid">
-<article class="game" id="game-letters">
+<a class="game" id="game-letters" href="/games/letters/">
+    <img src="/img/games/letters.jpg" alt="الحروف — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>الحروف</h2>
-      <p class="desc">الطفل يشوف الحرف ويلمس الصورة اللي بتبدأ بيه، مع النطق والصوت — تدريب على الحروف واحد واحد.</p>
-      <p class="meta">٤–٦ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/letters/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">يشوف الحرف ويلمس الصورة اللي بتبدأ بيه، مع النطق.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-letters-ar">
+  </a>
+<a class="game" id="game-letters-ar" href="/games/letters-ar/">
+    <img src="/img/games/letters-ar.jpg" alt="الحروف العربية — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>الحروف العربية</h2>
-      <p class="desc">الحروف العربية بأشكالها في أول ووسط وآخر الكلمة، بلعب وسمع ونطق.</p>
-      <p class="meta">٤–٧ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/letters-ar/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">الحروف بأشكالها في أول ووسط وآخر الكلمة، بلعب ونطق.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-letters-word">
+  </a>
+<a class="game" id="game-letters-word" href="/games/letters-word/">
+    <img src="/img/games/letters-word.jpg" alt="الحروف والكلمات — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>الحروف والكلمات</h2>
-      <p class="desc">يكوّن كلمات من الحروف: يلمس الحرف ويحطه في مكانه ويقرأ الكلمة.</p>
-      <p class="meta">٥–٧ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/letters-word/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">يكوّن كلمات: يلمس الحرف ويحطه في مكانه ويقرأ.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-letters-word-en">
+  </a>
+<a class="game" id="game-letters-word-en" href="/games/letters-word-en/">
+    <img src="/img/games/letters-word-en.jpg" alt="Letters & Words — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>Letters & Words</h2>
-      <p class="desc">The same word-building game in English: pick the letters, build the word, hear it read.</p>
-      <p class="meta">5–7 years · English · works offline</p>
-      <a class="btn btn-play" href="/games/letters-word-en/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">Build words from letters in English — pick, build, hear it read.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-teddy">
+  </a>
+<a class="game" id="game-teddy" href="/games/teddy-jigsaw/">
+    <img src="/img/games/teddy-jigsaw.jpg" alt="بازل الدبدوب — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>بازل الدبدوب</h2>
-      <p class="desc">بازل قطع للدبدوب: يركّب الصورة قطعة قطعة، من ٤ قطع لحد ١٢.</p>
-      <p class="meta">٣–٦ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/teddy-jigsaw/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">بازل الدبدوب: يركّب الصورة قطعة قطعة من ٤ لـ١٢.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-teddy-en">
+  </a>
+<a class="game" id="game-teddy-en" href="/games/teddy-jigsaw-en/">
+    <img src="/img/games/teddy-jigsaw-en.jpg" alt="Teddy Jigsaw — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>Teddy Jigsaw</h2>
-      <p class="desc">Teddy jigsaw in English — drag the pieces and finish the picture.</p>
-      <p class="meta">3–6 years · English · works offline</p>
-      <a class="btn btn-play" href="/games/teddy-jigsaw-en/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">Teddy jigsaw in English — drag the pieces and finish it.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-badr">
+  </a>
+<a class="game" id="game-badr" href="/games/badr/">
+    <img src="/img/games/badr.jpg" alt="بدر ينوّر البحر — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>بدر ينوّر البحر</h2>
-      <p class="desc">اسبح مع بدر في ١٨ مرحلة تحت البحر، اجمع اللؤلؤ المضيء وابعد عن الظلام. إصبع واحد للتحريك وضغطة للانطلاق.</p>
-      <p class="meta">١٨ مرحلة · عربي وإنجليزي · ٤–٧ سنين</p>
-      <a class="btn btn-play" href="/games/badr/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">اسبح في ١٨ مرحلة، اجمع اللؤلؤ وابعد عن الظلام.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-coloring">
+  </a>
+<a class="game" id="game-coloring" href="/games/coloring/">
+    <img src="/img/games/coloring.jpg" alt="لعبة التلوين — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>لعبة التلوين</h2>
-      <p class="desc">٨ رسومات يلوّنها الطفل بإيده (نجمة، حوت، أرنب، بدر، بالونة، سمكة، زهرة، قطة) والألوان بتتحفظ.</p>
-      <p class="meta">٣–٧ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/coloring/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">٨ رسومات يلوّنها بإيده والألوان بتتحفظ.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-coloring-book">
+  </a>
+<a class="game" id="game-coloring-book" href="/games/coloring-book/">
+    <img src="/img/games/coloring-book.jpg" alt="كتاب التلوين (١٠ صفحات) — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>كتاب التلوين (١٠ صفحات)</h2>
-      <p class="desc">كتاب تلوين تفاعلي ١٠ صفحات: يلوّن على الشاشة أو يطبع الصفحة ويلوّن بالورق.</p>
-      <p class="meta">٤–٧ سنين · عربي · من غير نت</p>
-      <a class="btn btn-play" href="/games/coloring-book/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">١٠ صفحات تلوين على الشاشة أو على الورق.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
-<article class="game" id="game-clock">
+  </a>
+<a class="game" id="game-clock" href="/games/clock/">
+    <img src="/img/games/clock.jpg" alt="لعبة الساعة — صورة من اللعبة" width="720" height="480" loading="lazy">
     <div class="body">
       <h2>لعبة الساعة</h2>
-      <p class="desc">الطفل يحرّك عقارب الساعة ويظبط الوقت، والساعة بتنطق الوقت بصوتها — بأربع لغات.</p>
-      <p class="meta">٤ لغات: عربي وإنجليزي وألماني وفرنساوي · ٥–٨ سنين</p>
-      <a class="btn btn-play" href="/games/clock/" target="_blank" rel="noopener">▶ العب</a>
+      <p class="desc">يحرّك العقارب ويظبط الوقت، والساعة بتنطق — ٤ لغات.</p>
+      <span class="btn btn-play">▶ العب</span>
     </div>
-  </article>
+  </a>
 </div>
 
 <div class="card">
