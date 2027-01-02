@@ -130,6 +130,7 @@ nav a.appnav{font-weight:inherit}
 @media(max-width:560px){.apppromo{flex-direction:column;text-align:center}.apppromo-tx{width:100%}}
 .apppromo-price{margin:10px 0 0!important;font-size:15px!important;color:#f7e3a6!important}
 .apppromo-price b{font-size:21px;color:#fff}
+.allres{display:block;text-align:center;padding:14px 10px;font-weight:700;color:#0f6b5f;text-decoration:none}
 </style>
 </head>
 <body>
@@ -395,14 +396,18 @@ document.addEventListener('DOMContentLoaded',function(){
   dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeD)});
   var lay=document.getElementById('searchLay'),q=document.getElementById('q'),res=document.getElementById('results');
   var IDX=JSON.parse(document.getElementById('pindex').textContent);
+  var FULL=null; fetch('/search-index.json').then(function(r){return r.json()}).then(function(d){FULL=d}).catch(function(){});
   function esc(t){return t.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
   function render(v){
     v=(v||'').trim();
     if(!v){res.innerHTML='<p class="empty">اكتب اسم حاجة: تلوين، حروف، قصص، لعبة، فونكس…</p>';return}
-    var t=v.toLowerCase();
-    var hits=IDX.filter(function(x){return (x.t+' '+x.k).toLowerCase().indexOf(t)>-1});
+    var t=v.toLowerCase(), SRC=FULL||IDX;
+    var hits=SRC.filter(function(x){return (x.t+' '+x.k).toLowerCase().indexOf(t)>-1});
     if(!hits.length){res.innerHTML='<p class="empty">مفيش نتيجة لـ «'+esc(v)+'».<br>جرّب كلمة تانية زي: تلوين، حروف، قصص، لعبة.</p>';return}
-    res.innerHTML=hits.map(function(x){return '<a class="res" href="'+x.u+'"><img src="'+x.c+'" alt="" loading="lazy"><span><span class="rt">'+esc(x.t)+'</span><span class="rp">'+esc(x.p)+'</span></span></a>'}).join('');
+    var top=hits.slice(0,8);
+    var html=top.map(function(x){return '<a class="res" href="'+x.u+'">'+(x.c?'<img src="'+x.c+'" alt="" loading="lazy">':'')+'<span><span class="rt">'+esc(x.t)+'</span><span class="rp">'+esc(x.p||'')+'</span></span></a>'}).join('');
+    html+='<a class="allres" href="/search/?q='+encodeURIComponent(v)+'">كل النتائج ('+hits.length+') في صفحة البحث ←</a>';
+    res.innerHTML=html;
   }
   function openS(){lay.hidden=false;document.body.style.overflow='hidden';q.value='';render('');setTimeout(function(){q.focus()},60)}
   function closeS(){lay.hidden=true;document.body.style.overflow=''}
