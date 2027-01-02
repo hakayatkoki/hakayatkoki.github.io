@@ -57,7 +57,8 @@
    "price_num": 99,
    "channel": "both",
    "section": "الباقات",
-   "id": "17"
+   "id": "17",
+   "card": "/covers/card-badr-pack-20.jpg"
   },
   {
    "url": "/badr-pack-6-9/",
@@ -71,7 +72,8 @@
    "price_num": 99,
    "channel": "both",
    "section": "الباقات",
-   "id": "18"
+   "id": "18",
+   "card": "/covers/card-badr-pack-6-9.jpg"
   },
   {
    "url": "/reading-workbook/",
@@ -85,7 +87,8 @@
    "price_num": 129,
    "channel": "both",
    "section": "كتب الصف الأول",
-   "id": "14"
+   "id": "14",
+   "card": "/covers/card-reading-workbook.jpg"
   },
   {
    "url": "/coloring-book/",
@@ -99,7 +102,8 @@
    "price_num": 119,
    "channel": "both",
    "section": "كتب الصف الأول",
-   "id": "15"
+   "id": "15",
+   "card": "/covers/card-coloring-book.jpg"
   },
   {
    "url": "/horofi/",
@@ -113,7 +117,8 @@
    "price_num": 149,
    "channel": "both",
    "section": "كتب الصف الأول",
-   "id": "13"
+   "id": "13",
+   "card": "/covers/card-horofi.jpg"
   },
   {
    "url": "/badr-game/",
@@ -127,7 +132,8 @@
    "price_num": 149,
    "channel": "both",
    "section": "الألعاب",
-   "id": "19"
+   "id": "19",
+   "card": "/covers/card-badr-game.jpg"
   },
   {
    "url": "/badr-story/",
@@ -141,7 +147,8 @@
    "price_num": 149,
    "channel": "both",
    "section": "الحكايات",
-   "id": "16"
+   "id": "16",
+   "card": "/covers/card-badr-story.jpg"
   },
   {
    "url": "/edu-bundle/",
@@ -197,7 +204,8 @@
    "price_num": 149,
    "channel": "both",
    "section": "القوالب",
-   "id": "20"
+   "id": "20",
+   "card": "/covers/card-menu-templates.jpg"
   },
   {
    "url": "/free-coloring/",
@@ -240,7 +248,8 @@
    "price_num": 50,
    "channel": "both",
    "section": "كتب الصف الأول",
-   "id": "7"
+   "id": "7",
+   "card": "/covers/card-german-g1.jpg"
   },
   {
    "url": "/books/french-g1/",
@@ -254,7 +263,8 @@
    "price_num": 50,
    "channel": "both",
    "section": "كتب الصف الأول",
-   "id": "8"
+   "id": "8",
+   "card": "/covers/card-french-g1.jpg"
   },
   {
    "url": "/books/arabic-g1/",
@@ -314,7 +324,8 @@
    "download": "/dl/tawleel-huruf.pdf",
    "channel": "both",
    "section": "المجاني",
-   "id": "149"
+   "id": "149",
+   "card": "/covers/card-tawleel-huruf.jpg"
   },
   {
    "url": "/books/tawleel-arqam/",
@@ -329,7 +340,8 @@
    "download": "/dl/tawleel-arqam.pdf",
    "channel": "both",
    "section": "المجاني",
-   "id": "150"
+   "id": "150",
+   "card": "/covers/card-tawleel-arqam.jpg"
   },
   {
    "url": "/sleep-stories/",
@@ -343,7 +355,8 @@
    "bot_price": "199",
    "channel": "both",
    "section": "الحكايات",
-   "id": "12"
+   "id": "12",
+   "card": "/covers/card-sleep-stories.jpg"
   },
   {
    "url": "/inside/coloring/",
@@ -374,7 +387,8 @@
    "bot_price": null,
    "channel": "both",
    "section": "المجاني",
-   "id": "p26"
+   "id": "p26",
+   "card": "/covers/card-tawleel-badr.jpg"
   },
   {
    "url": "/inside/story-1/",
@@ -650,7 +664,8 @@
    "bot_name": null,
    "bot_price": null,
    "section": "المجاني",
-   "id": "p47"
+   "id": "p47",
+   "card": "/covers/card-tawleel-hayawanat.jpg"
   }
  ]
 }
