@@ -11,7 +11,7 @@
    "bot_name": "كتاب الساعة — الصف الأول (٤٤ صفحة)",
    "bot_price": "0",
    "price_num": 0,
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "4",
    "card": "/covers/card-clock-g1.jpg"
@@ -26,7 +26,7 @@
    "bot_name": "كتاب الساعة بالإنجليزي — الصف الأول (٤٤ صفحة)",
    "bot_price": "50",
    "price_num": 50,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "5",
    "card": "/covers/card-clock-en.jpg"
@@ -41,7 +41,7 @@
    "bot_name": "الصوتيات — مجانًا",
    "bot_price": "0",
    "price_num": 0,
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "22"
   },
@@ -55,7 +55,7 @@
    "bot_name": "حزمة أنشطة بدر ٤ لـ٧ سنين (٢٠ صفحة)",
    "bot_price": 99,
    "price_num": 99,
-   "channel": "site",
+   "channel": "both",
    "section": "الباقات",
    "id": "17"
   },
@@ -69,7 +69,7 @@
    "bot_name": "حزمة أنشطة بدر ٦ لـ٩ سنين (١٨ صفحة)",
    "bot_price": 99,
    "price_num": 99,
-   "channel": "site",
+   "channel": "both",
    "section": "الباقات",
    "id": "18"
   },
@@ -83,7 +83,7 @@
    "bot_name": "مذكرة تأسيس القراءة والكتابة (٣٦ صفحة)",
    "bot_price": 129,
    "price_num": 129,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "14"
   },
@@ -97,7 +97,7 @@
    "bot_name": "كتاب تلوين للأطفال (٢٦ صفحة، ٢٤ رسمة)",
    "bot_price": 119,
    "price_num": 119,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "15"
   },
@@ -111,7 +111,7 @@
    "bot_name": "حروفي الأولى، الدفتر الكامل (33 صفحة)",
    "bot_price": "149",
    "price_num": 149,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "13"
   },
@@ -139,7 +139,7 @@
    "bot_name": "بدر في البحر العميق، الحكاية",
    "bot_price": "149",
    "price_num": 149,
-   "channel": "site",
+   "channel": "both",
    "section": "الحكايات",
    "id": "16"
   },
@@ -153,7 +153,7 @@
    "bot_name": "الباقة التعليمية، حروفي الأولى ولعبة بدر",
    "bot_price": 249,
    "price_num": 249,
-   "channel": "site",
+   "channel": "both",
    "section": "الباقات",
    "id": "11"
   },
@@ -167,7 +167,7 @@
    "bot_name": "باقة كوكي الكاملة، المذكرة والتلوين وحزمة الأنشطة",
    "bot_price": 299,
    "price_num": 299,
-   "channel": "site",
+   "channel": "both",
    "section": "الباقات",
    "id": "10"
   },
@@ -181,7 +181,7 @@
    "bot_name": "باقة بدر الكاملة، لعبة وحكاية وأنشطة وكراسة",
    "bot_price": "249",
    "price_num": 249,
-   "channel": "site",
+   "channel": "both",
    "section": "الباقات",
    "id": "9"
   },
@@ -195,7 +195,7 @@
    "bot_name": "قوالب منيو ولوجو عربي",
    "bot_price": "149",
    "price_num": 149,
-   "channel": "site",
+   "channel": "both",
    "section": "القوالب",
    "id": "20"
   },
@@ -209,7 +209,7 @@
    "bot_name": "ورقة تلوين مجانية",
    "bot_price": "0",
    "price_num": 0,
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "21"
   },
@@ -223,7 +223,7 @@
    "bot_name": "كتاب الإنجليزي — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
    "price_num": 50,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "6",
    "card": "/covers/card-english-g1.jpg"
@@ -238,7 +238,7 @@
    "bot_name": "كتاب الألماني — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
    "price_num": 50,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "7"
   },
@@ -252,7 +252,7 @@
    "bot_name": "كتاب الفرنسي — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
    "price_num": 50,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "8"
   },
@@ -266,7 +266,7 @@
    "bot_name": "كتاب العربي — تأسيس الصف الأول (٤٤ صفحة)",
    "bot_price": "50",
    "price_num": 50,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "3",
    "card": "/covers/card-arabic-g1.jpg"
@@ -281,7 +281,7 @@
    "bot_name": "كتاب العلوم — الصف الأول (٤٤ صفحة)",
    "bot_price": "149",
    "price_num": 149,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "1",
    "card": "/covers/card-science-g1.jpg"
@@ -296,7 +296,7 @@
    "bot_name": "كتاب اكتشف — الصف الأول (٤٤ صفحة)",
    "bot_price": "149",
    "price_num": 149,
-   "channel": "site",
+   "channel": "both",
    "section": "كتب الصف الأول",
    "id": "2",
    "card": "/covers/card-discovery-g1.jpg"
@@ -312,7 +312,7 @@
    "bot_price": "0",
    "price_num": 0,
    "download": "/dl/tawleel-huruf.pdf",
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "149"
   },
@@ -327,7 +327,7 @@
    "bot_price": "0",
    "price_num": 0,
    "download": "/dl/tawleel-arqam.pdf",
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "150"
   },
@@ -341,7 +341,7 @@
    "bot_code": "k-sleep10",
    "bot_name": "قصص ما قبل النوم، باكدج 10 حكايات (PDF + 10 تسجيلات صوتية)",
    "bot_price": "199",
-   "channel": "site",
+   "channel": "both",
    "section": "الحكايات",
    "id": "12"
   },
@@ -369,10 +369,10 @@
    "cover": "/covers/tawleel-badr.jpg",
    "download": "/dl/tawleel-badr.pdf",
    "bot_id": null,
-   "bot_code": null,
+   "bot_code": "k-coloring-2",
    "bot_name": null,
    "bot_price": null,
-   "channel": "site",
+   "channel": "both",
    "section": "المجاني",
    "id": "p26"
   },
@@ -643,10 +643,10 @@
    "price_num": 0,
    "cover": "/covers/tawleel-hayawanat.jpg",
    "download": "/dl/tawleel-hayawanat.pdf",
-   "channel": "site",
+   "channel": "both",
    "kind": "coloring",
    "bot_id": null,
-   "bot_code": null,
+   "bot_code": "k-coloring-3",
    "bot_name": null,
    "bot_price": null,
    "section": "المجاني",
