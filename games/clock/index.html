@@ -165,7 +165,7 @@
   </div>
 
   <div class="ck-main">
-  <div class="ck-task" id="ckTask">اضبط الساعة على <b>3:00</b></div>
+  <div class="ck-task" id="ckTask">اضبط الساعة على <b>٣:٠٠</b></div>
 
   <div class="ck-clockwrap">
     <svg id="ckClock" viewBox="0 0 400 400" role="img" aria-label="ساعة">
@@ -205,7 +205,7 @@
     </svg>
   </div>
 
-  <div class="ck-readout" id="ckReadout">3:00</div>
+  <div class="ck-readout" id="ckReadout">٣:٠٠</div>
   <div class="ck-phrase" id="ckPhrase"></div>
   </div>
 
@@ -220,7 +220,7 @@
   <div class="ck-win-card">
     <div class="ck-win-emoji">🎉</div>
     <div class="ck-win-title" id="ckWinTitle">أحسنت!</div>
-    <div class="ck-win-time" id="ckWinTime">3:00</div>
+    <div class="ck-win-time" id="ckWinTime">٣:٠٠</div>
     <div class="ck-win-phrase" id="ckWinPhrase"></div>
     <button class="ck-btn next" id="ckWinNext" type="button"><span id="ckWinNextLabel">ساعة تانية</span></button>
   </div>
@@ -315,7 +315,7 @@
   }
 
   /* digits shown on the clock face and readout */
-  var AR_DIGITS = ['0','1','2','3','4','5','6','7','8','9'];
+  var AR_DIGITS = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function digits(str, lang) {
     if (lang !== 'ar') return str;
     return String(str).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; });
