@@ -637,6 +637,18 @@
    "section": "كتب الصف الأول",
    "channel": "both",
    "bot_id": null
+  },
+  {
+   "url": "/books/grade1-bundle/",
+   "name": "باقة الصف الأول — العلوم + اكتشف + العربي",
+   "price": "349 بدل 447 ج.م",
+   "price_num": 349,
+   "bot_code": "k-bundle-g1",
+   "bot_id": null,
+   "cover": "/covers/book3d-grade1-bundle.jpg",
+   "card": "/covers/book3d-grade1-bundle.jpg",
+   "section": "الباقات",
+   "channel": "both"
   }
  ]
 }
