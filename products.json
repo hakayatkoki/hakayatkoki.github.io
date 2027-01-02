@@ -13,7 +13,8 @@
    "price_num": 0,
    "channel": "site",
    "section": "المجاني",
-   "id": "4"
+   "id": "4",
+   "card": "/covers/card-clock-g1.jpg"
   },
   {
    "url": "/books/clock-g1/",
@@ -27,7 +28,8 @@
    "price_num": 50,
    "channel": "site",
    "section": "كتب الصف الأول",
-   "id": "5"
+   "id": "5",
+   "card": "/covers/card-clock-en.jpg"
   },
   {
    "url": "/phonics-grade1/",
@@ -223,7 +225,8 @@
    "price_num": 50,
    "channel": "site",
    "section": "كتب الصف الأول",
-   "id": "6"
+   "id": "6",
+   "card": "/covers/card-english-g1.jpg"
   },
   {
    "url": "/books/german-g1/",
@@ -265,7 +268,8 @@
    "price_num": 50,
    "channel": "site",
    "section": "كتب الصف الأول",
-   "id": "3"
+   "id": "3",
+   "card": "/covers/card-arabic-g1.jpg"
   },
   {
    "url": "/books/science-g1/",
@@ -279,7 +283,8 @@
    "price_num": 149,
    "channel": "site",
    "section": "كتب الصف الأول",
-   "id": "1"
+   "id": "1",
+   "card": "/covers/card-science-g1.jpg"
   },
   {
    "url": "/books/discovery-g1/",
@@ -293,7 +298,8 @@
    "price_num": 149,
    "channel": "site",
    "section": "كتب الصف الأول",
-   "id": "2"
+   "id": "2",
+   "card": "/covers/card-discovery-g1.jpg"
   },
   {
    "url": "/books/tawleel-huruf/",
