@@ -1,5 +1,5 @@
 {
- "count": 46,
+ "count": 47,
  "products": [
   {
    "url": "/free/clock-g1/",
@@ -77,7 +77,7 @@
    "url": "/coloring-book/",
    "name": "كتب تلوين أطفال pdf — 26 صفحة",
    "price": "119 ج.م",
-   "cover": "/covers/coloring-book.png",
+   "cover": "/covers/coloring-book.jpg",
    "bot_id": "15",
    "bot_code": "k-coloring",
    "bot_name": "كتاب تلوين للأطفال (٢٦ صفحة، ٢٤ رسمة)",
@@ -537,6 +537,20 @@
    "channel": "app",
    "kind": "subscription",
    "bot_code": null
+  },
+  {
+   "url": "/books/tawleel-hayawanat/",
+   "name": "تلوين الحيوانات — كتاب تلوين مجاني (PDF، 16 صفحة تلوين)",
+   "price": "مجاني",
+   "price_num": 0,
+   "cover": "/covers/tawleel-hayawanat.jpg",
+   "download": "/dl/tawleel-hayawanat.pdf",
+   "channel": "site",
+   "kind": "coloring",
+   "bot_id": null,
+   "bot_code": null,
+   "bot_name": null,
+   "bot_price": null
   }
  ]
 }
