@@ -165,7 +165,7 @@
   </div>
 
   <div class="ck-main">
-  <div class="ck-task" id="ckTask">اضبط الساعة على <b>٣:٠٠</b></div>
+  <div class="ck-task" id="ckTask">اضبط الساعة على <b>3:00</b></div>
 
   <div class="ck-clockwrap">
     <svg id="ckClock" viewBox="0 0 400 400" role="img" aria-label="ساعة">
@@ -315,7 +315,7 @@
   }
 
   /* digits shown on the clock face and readout */
-  var AR_DIGITS = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  var AR_DIGITS = ['0','1','2','3','4','5','6','7','8','9'];
   function digits(str, lang) {
     if (lang !== 'ar') return str;
     return String(str).replace(/[0-9]/g, function (d) { return AR_DIGITS[+d]; });

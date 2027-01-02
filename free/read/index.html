@@ -33,7 +33,7 @@ body{background:#20211f;color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kuf
 <p class="hint">اسحب بصباعك يمين أو شمال، أو استخدم الأزرار تحت</p>
 <div class="bar">
   <button id="prev" type="button">السابق</button>
-  <span class="count" id="cnt">١ / ١</span>
+  <span class="count" id="cnt">1 / 1</span>
   <button id="next" type="button">التالي</button>
 </div>
 <script>
@@ -51,7 +51,7 @@ var img=document.getElementById('pg'),cnt=document.getElementById('cnt'),prev=do
 document.getElementById('nm').textContent=d.t;
 document.getElementById('dl').href=d.f;
 function src(n){return d.p+String(n).padStart(2,'0')+d.ext;}
-function ar(n){return String(n).replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[x];});}
+function ar(n){return String(n).replace(/[0-9]/g,function(x){return '0123456789'[x];});}
 function show(n){
   i=Math.max(1,Math.min(d.n,n));
   img.src=src(i);
