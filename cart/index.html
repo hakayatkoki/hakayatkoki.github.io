@@ -116,16 +116,11 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
     else if(t.dataset.rm){window.KokiCart.remove(t.dataset.rm);render()}
   });
   copyEl.addEventListener('click',function(){
-    var lines=window.KokiCart.lines(), txt='طلب حكايات كوكي
-';
-    lines.forEach(function(l){txt+='• '+l.name+' ×'+l.qty+' = '+(l.price*l.qty)+' ج.م
-'});
-    txt+='الإجمالي: '+window.KokiCart.total()+' ج.م
-';
-    txt+='الاسم: '+(document.getElementById('nm').value||'—')+'
-';
-    txt+='التليفون: '+(document.getElementById('ph').value||'—')+'
-';
+    var lines=window.KokiCart.lines(), txt='طلب حكايات كوكي\n';
+    lines.forEach(function(l){txt+='• '+l.name+' ×'+l.qty+' = '+(l.price*l.qty)+' ج.م\n'});
+    txt+='الإجمالي: '+window.KokiCart.total()+' ج.م\n';
+    txt+='الاسم: '+(document.getElementById('nm').value||'—')+'\n';
+    txt+='التليفون: '+(document.getElementById('ph').value||'—')+'\n';
     txt+='العنوان: '+(document.getElementById('ad').value||'—');
     navigator.clipboard.writeText(txt).then(function(){copyEl.textContent='✓ اتنسخ — الصقه في البوت';setTimeout(function(){copyEl.textContent='انسخ ملخص الطلب'},2000)});
   });
