@@ -14,8 +14,14 @@
   function loadCatalog() {
     if (cat) return Promise.resolve(cat);
     if (catPromise) return catPromise;
-    catPromise = fetch('/cart-catalog.json').then(function (r) { return r.json(); }).then(function (d) {
+    catPromise = fetch('/cart-catalog.json', { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('catalog ' + r.status);
+      return r.json();
+    }).then(function (d) {
       cat = d.map || d; return cat;
+    }).catch(function (e) {
+      catPromise = null;           // المحاولة الجاية تعيد التحميل بدل ما تفضل معلّقة
+      throw e;
     });
     return catPromise;
   }

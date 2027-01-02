@@ -85,26 +85,29 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
   var totalEl=document.getElementById('total'), sendEl=document.getElementById('send'), codeEl=document.getElementById('code');
   var errEl=document.getElementById('err'), copyEl=document.getElementById('copy');
   function money(n){return n+' ج.م'}
+  function paintRows(){
+    var lines=window.KokiCart.lines();
+    if(!lines.length){ itemsEl.innerHTML='<p class="empty">السلة فاضية. <a href="/products/">شوف المنتجات</a> وابدأ تضيف.</p>'; sumEl.hidden=true; return }
+    sumEl.hidden=false;
+    itemsEl.innerHTML=lines.map(function(l){
+      return '<div class="crow"><span class="nm">'+l.name+'</span>'+
+        '<span class="qty"><button data-dec="'+l.id+'" aria-label="قلل">−</button><span>'+l.qty+'</span><button data-inc="'+l.id+'" aria-label="زود">+</button></span>'+
+        '<span class="pr">'+money(l.price*l.qty)+'</span>'+
+        '<button class="rm" data-rm="'+l.id+'">احذف</button></div>';
+    }).join('');
+    totalEl.textContent=money(window.KokiCart.total());
+    var o=window.KokiCart.orderLink();
+    codeEl.textContent=o.code;
+    sendEl.href=o.url;
+    var okLen=o.length<=64;
+    sendEl.toggleAttribute('disabled',!okLen);
+    errEl.hidden=okLen;
+    if(!okLen) errEl.textContent='الطلب كبير على لينك واحد (أكتر من 10 أصناف أو لينك أطول من 64 حرف). قلّل الأصناف.';
+  }
   function render(){
-    window.KokiCart.loadCatalog().then(function(){
-      var lines=window.KokiCart.lines();
-      if(!lines.length){ itemsEl.innerHTML='<p class="empty">السلة فاضية. <a href="/products/">شوف المنتجات</a> وابدأ تضيف.</p>'; sumEl.hidden=true; return }
-      sumEl.hidden=false;
-      itemsEl.innerHTML=lines.map(function(l){
-        return '<div class="crow"><span class="nm">'+l.name+'</span>'+
-          '<span class="qty"><button data-dec="'+l.id+'" aria-label="قلل">−</button><span>'+l.qty+'</span><button data-inc="'+l.id+'" aria-label="زود">+</button></span>'+
-          '<span class="pr">'+money(l.price*l.qty)+'</span>'+
-          '<button class="rm" data-rm="'+l.id+'">احذف</button></div>';
-      }).join('');
-      totalEl.textContent=money(window.KokiCart.total());
-      var o=window.KokiCart.orderLink();
-      codeEl.textContent=o.code;
-      sendEl.href=o.url;
-      var okLen=o.length<=64;
-      sendEl.toggleAttribute('disabled',!okLen);
-      errEl.hidden=okLen;
-      if(!okLen) errEl.textContent='الطلب كبير على لينك واحد (أكتر من 10 أصناف أو لينك أطول من 64 حرف). قلّل الأصناف.';
-    });
+    try{ paintRows() }catch(e){}
+    window.KokiCart.loadCatalog().then(function(){ try{ paintRows() }catch(e){} })
+      .catch(function(){ /* الكتالوج مش متاح: الأصناف بتظهر بأسمائها الاحتياطية */ });
   }
   document.addEventListener('click',function(e){
     var t=e.target;
