@@ -598,6 +598,45 @@
    "section": "المجاني",
    "id": "p47",
    "card": "/covers/book3d-tawleel-hayawanat.jpg"
+  },
+  {
+   "url": "/books/science-g1/",
+   "name": "العلوم — الصف الأول — عالمي وأنا أستكشفه",
+   "price": "149 ج.م",
+   "price_num": 149,
+   "bot_code": "k-science",
+   "file": "hakayat-koki-science-g1-ce138f1e.pdf",
+   "cover": "/covers/book3d-science-g1.jpg",
+   "card": "/covers/book3d-science-g1.jpg",
+   "section": "كتب الصف الأول",
+   "channel": "both",
+   "bot_id": null
+  },
+  {
+   "url": "/books/discovery-g1/",
+   "name": "اكتشف — الصف الأول — أنا والعالم من حولي",
+   "price": "149 ج.م",
+   "price_num": 149,
+   "bot_code": "k-discovery",
+   "file": "hakayat-koki-discover-g1-896db9bd.pdf",
+   "cover": "/covers/book3d-discovery-g1.jpg",
+   "card": "/covers/book3d-discovery-g1.jpg",
+   "section": "كتب الصف الأول",
+   "channel": "both",
+   "bot_id": null
+  },
+  {
+   "url": "/books/arabic-g1/",
+   "name": "العربي — تأسيس الصف الأول، كتاب واحد",
+   "price": "149 ج.م",
+   "price_num": 149,
+   "bot_code": "k-arabic",
+   "file": "hakayat-koki-arabic-g1-27ca963c.pdf",
+   "cover": "/covers/book3d-arabic-g1.jpg",
+   "card": "/covers/book3d-arabic-g1.jpg",
+   "section": "كتب الصف الأول",
+   "channel": "both",
+   "bot_id": null
   }
  ]
 }
