@@ -5,7 +5,7 @@
    "url": "/free/clock-g1/",
    "name": "الساعة — الصف الأول (كتاب الوقت كامل)",
    "price": "مجانًا",
-   "cover": "/covers/clock-g1.jpg",
+   "cover": "/covers/book3d-clock-g1.jpg",
    "bot_id": "4",
    "bot_code": "k-clock",
    "bot_name": "كتاب الساعة — الصف الأول (٤٤ صفحة)",
@@ -14,7 +14,7 @@
    "channel": "both",
    "section": "المجاني",
    "id": "4",
-   "card": "/covers/card-clock-g1.jpg"
+   "card": "/covers/book3d-clock-g1.jpg"
   },
   {
    "url": "/books/clock-g1/",
@@ -35,7 +35,7 @@
    "url": "/phonics-grade1/",
    "name": "تأسيس الحروف والصوت — الصف الأول (كتاب + امتحان)",
    "price": "مجانًا",
-   "cover": "/covers/phonics-grade1-cover.png",
+   "cover": "/covers/book3d-phonics-grade1-cover.jpg",
    "bot_id": "22",
    "bot_code": "k-phonics",
    "bot_name": "الصوتيات — مجانًا",
@@ -44,13 +44,13 @@
    "channel": "both",
    "section": "المجاني",
    "id": "22",
-   "card": "/covers/card-phonics-grade1.jpg"
+   "card": "/covers/book3d-phonics-grade1-cover.jpg"
   },
   {
    "url": "/badr-pack-20/",
    "name": "حزمة أنشطة بدر — 20 صفحة",
    "price": "99 ج.م",
-   "cover": "/covers/badr-pack-20.jpg",
+   "cover": "/covers/book3d-badr-pack-20.jpg",
    "bot_id": "17",
    "bot_code": "k-pack",
    "bot_name": "حزمة أنشطة بدر ٤ لـ٧ سنين (٢٠ صفحة)",
@@ -59,13 +59,13 @@
    "channel": "both",
    "section": "الباقات",
    "id": "17",
-   "card": "/covers/card-badr-pack-20.jpg"
+   "card": "/covers/book3d-badr-pack-20.jpg"
   },
   {
    "url": "/badr-pack-6-9/",
    "name": "حزمة أنشطة بدر 6–9 سنين — 18 صفحة",
    "price": "99 ج.م",
-   "cover": "/covers/badr-pack-6-9-page1.png",
+   "cover": "/covers/book3d-badr-pack-6-9-page1.jpg",
    "bot_id": "18",
    "bot_code": "k-pack-69",
    "bot_name": "حزمة أنشطة بدر ٦ لـ٩ سنين (١٨ صفحة)",
@@ -74,13 +74,13 @@
    "channel": "both",
    "section": "الباقات",
    "id": "18",
-   "card": "/covers/card-badr-pack-6-9.jpg"
+   "card": "/covers/book3d-badr-pack-6-9-page1.jpg"
   },
   {
    "url": "/reading-workbook/",
    "name": "مذكرة تأسيس القراءة والكتابة — 36 صفحة",
    "price": "129 ج.م",
-   "cover": "/covers/reading-workbook-page1.png",
+   "cover": "/covers/book3d-reading-workbook-page1.jpg",
    "bot_id": "14",
    "bot_code": "k-reading",
    "bot_name": "مذكرة تأسيس القراءة والكتابة (٣٦ صفحة)",
@@ -89,13 +89,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "14",
-   "card": "/covers/card-reading-workbook.jpg"
+   "card": "/covers/book3d-reading-workbook-page1.jpg"
   },
   {
    "url": "/coloring-book/",
    "name": "كتب تلوين أطفال pdf — 26 صفحة",
    "price": "119 ج.م",
-   "cover": "/covers/coloring-book.jpg",
+   "cover": "/covers/book3d-coloring-book.jpg",
    "bot_id": "15",
    "bot_code": "k-coloring",
    "bot_name": "كتاب تلوين للأطفال (٢٦ صفحة، ٢٤ رسمة)",
@@ -104,13 +104,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "15",
-   "card": "/covers/card-coloring-book.jpg"
+   "card": "/covers/book3d-coloring-book.jpg"
   },
   {
    "url": "/horofi/",
    "name": "حروفي الأولى — 33 صفحة",
    "price": "149 ج.م",
-   "cover": "/covers/horofi.jpg",
+   "cover": "/covers/book3d-horofi.jpg",
    "bot_id": "13",
    "bot_code": "k-workbook",
    "bot_name": "حروفي الأولى، الدفتر الكامل (33 صفحة)",
@@ -119,13 +119,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "13",
-   "card": "/covers/card-horofi.jpg"
+   "card": "/covers/book3d-horofi.jpg"
   },
   {
    "url": "/badr-game/",
    "name": "بدر ينوّر البحر — 18 مرحلة",
    "price": "149 ج.م",
-   "cover": "/covers/badr-game.jpg",
+   "cover": "/covers/book3d-badr-game.jpg",
    "bot_id": "19",
    "bot_code": "k-game",
    "bot_name": "بدر ينوّر البحر",
@@ -134,13 +134,13 @@
    "channel": "both",
    "section": "الألعاب",
    "id": "19",
-   "card": "/covers/card-badr-game.jpg"
+   "card": "/covers/book3d-badr-game.jpg"
   },
   {
    "url": "/badr-story/",
    "name": "بدر في البحر العميق — الحكاية (PDF وصوت)",
    "price": "149 ج.م",
-   "cover": "/covers/badr-story.jpg",
+   "cover": "/covers/book3d-badr-story.jpg",
    "bot_id": "16",
    "bot_code": "k-story",
    "bot_name": "بدر في البحر العميق، الحكاية",
@@ -149,13 +149,13 @@
    "channel": "both",
    "section": "الحكايات",
    "id": "16",
-   "card": "/covers/card-badr-story.jpg"
+   "card": "/covers/book3d-badr-story.jpg"
   },
   {
    "url": "/edu-bundle/",
    "name": "الباقة التعليمية: الدفتر + اللعبة",
    "price": "249 بدل 298 ج.م",
-   "cover": "/covers/edu-bundle.png",
+   "cover": "/covers/book3d-edu-bundle.jpg",
    "bot_id": "11",
    "bot_code": "k-edu-249",
    "bot_name": "الباقة التعليمية، حروفي الأولى ولعبة بدر",
@@ -164,13 +164,13 @@
    "channel": "both",
    "section": "الباقات",
    "id": "11",
-   "card": "/covers/card-edu-bundle.jpg"
+   "card": "/covers/book3d-edu-bundle.jpg"
   },
   {
    "url": "/koki-bundle/",
    "name": "باقة كوكي الكاملة — 82 صفحة",
    "price": "299 بدل 347 ج.م",
-   "cover": "/covers/koki-bundle.png",
+   "cover": "/covers/book3d-koki-bundle.jpg",
    "bot_id": "10",
    "bot_code": "k-bundle-299",
    "bot_name": "باقة كوكي الكاملة، المذكرة والتلوين وحزمة الأنشطة",
@@ -179,7 +179,7 @@
    "channel": "both",
    "section": "الباقات",
    "id": "10",
-   "card": "/covers/card-koki-bundle.jpg"
+   "card": "/covers/book3d-koki-bundle.jpg"
   },
   {
    "url": "/badr-bundle/",
@@ -200,7 +200,7 @@
    "url": "/menu-templates/",
    "name": "حزمة قوالب منيو ولوجو عربي — 10 صفحات",
    "price": "149 ج.م",
-   "cover": "/covers/menu-templates.png",
+   "cover": "/covers/book3d-menu-templates.jpg",
    "bot_id": "20",
    "bot_code": "k-menu-149",
    "bot_name": "قوالب منيو ولوجو عربي",
@@ -209,13 +209,13 @@
    "channel": "both",
    "section": "القوالب",
    "id": "20",
-   "card": "/covers/card-menu-templates.jpg"
+   "card": "/covers/book3d-menu-templates.jpg"
   },
   {
    "url": "/free-coloring/",
    "name": "ورقة تلوين مجانية PDF",
    "price": "مجانًا",
-   "cover": "/covers/free-coloring.jpg",
+   "cover": "/covers/book3d-free-coloring.jpg",
    "bot_id": "21",
    "bot_code": "k-free",
    "bot_name": "ورقة تلوين مجانية",
@@ -224,7 +224,7 @@
    "channel": "both",
    "section": "المجاني",
    "id": "21",
-   "card": "/covers/card-free-coloring.jpg"
+   "card": "/covers/book3d-free-coloring.jpg"
   },
   {
    "url": "/books/english-g1/",
@@ -245,7 +245,7 @@
    "url": "/books/german-g1/",
    "name": "الألماني — الصف الأول، كتاب واحد (Deutsch 1)",
    "price": "50 ج.م",
-   "cover": "/covers/german-g1.jpg",
+   "cover": "/covers/book3d-german-g1.jpg",
    "bot_id": "7",
    "bot_code": "k-german",
    "bot_name": "كتاب الألماني — الصف الأول (٤٣ صفحة)",
@@ -254,13 +254,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "7",
-   "card": "/covers/card-german-g1.jpg"
+   "card": "/covers/book3d-german-g1.jpg"
   },
   {
    "url": "/books/french-g1/",
    "name": "الفرنسي — الصف الأول، كتاب واحد (Français 1)",
    "price": "50 ج.م",
-   "cover": "/covers/french-g1.jpg",
+   "cover": "/covers/book3d-french-g1.jpg",
    "bot_id": "8",
    "bot_code": "k-french",
    "bot_name": "كتاب الفرنسي — الصف الأول (٤٣ صفحة)",
@@ -269,7 +269,7 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "8",
-   "card": "/covers/card-french-g1.jpg"
+   "card": "/covers/book3d-french-g1.jpg"
   },
   {
    "url": "/books/arabic-g1/",
@@ -320,7 +320,7 @@
    "url": "/books/tawleel-huruf/",
    "name": "تلوين الحروف — كتاب تلوين عربي للأطفال (PDF، 28 صفحة تلوين)",
    "price": "مجاني",
-   "cover": "/covers/tawleel-huruf.jpg",
+   "cover": "/covers/book3d-tawleel-huruf.jpg",
    "bot_id": "149",
    "bot_code": "k-letters-coloring",
    "bot_name": "تلوين الحروف — كتاب تلوين عربي للأطفال (28 صفحة تلوين)",
@@ -330,13 +330,13 @@
    "channel": "both",
    "section": "المجاني",
    "id": "149",
-   "card": "/covers/card-tawleel-huruf.jpg"
+   "card": "/covers/book3d-tawleel-huruf.jpg"
   },
   {
    "url": "/books/tawleel-arqam/",
    "name": "تلوين الأرقام والعد — كتاب تلوين مجاني (PDF، 10 صفحات تلوين)",
    "price": "مجاني",
-   "cover": "/covers/tawleel-arqam.jpg",
+   "cover": "/covers/book3d-tawleel-arqam.jpg",
    "bot_id": "150",
    "bot_code": "k-arqam-coloring",
    "bot_name": "تلوين الأرقام والعد — كتاب تلوين مجاني (10 صفحات تلوين)",
@@ -346,14 +346,14 @@
    "channel": "both",
    "section": "المجاني",
    "id": "150",
-   "card": "/covers/card-tawleel-arqam.jpg"
+   "card": "/covers/book3d-tawleel-arqam.jpg"
   },
   {
    "url": "/sleep-stories/",
    "name": "قصص ما قبل النوم — 10 حكايات + 10 تسجيلات صوتية",
    "price": "199 ج.م",
    "price_num": 199,
-   "cover": "/covers/sleep-stories-page1.jpg",
+   "cover": "/covers/book3d-sleep-stories-page1.jpg",
    "bot_id": "12",
    "bot_code": "k-sleep10",
    "bot_name": "قصص ما قبل النوم، باكدج 10 حكايات (PDF + 10 تسجيلات صوتية)",
@@ -361,7 +361,7 @@
    "channel": "both",
    "section": "الحكايات",
    "id": "12",
-   "card": "/covers/card-sleep-stories.jpg"
+   "card": "/covers/book3d-sleep-stories-page1.jpg"
   },
   {
    "url": "/inside/coloring/",
@@ -384,7 +384,7 @@
    "name": "بدر في البحر — كتاب تلوين (PDF، 12 صفحة تلوين)",
    "price": "مجاني",
    "price_num": 0,
-   "cover": "/covers/tawleel-badr.jpg",
+   "cover": "/covers/book3d-tawleel-badr.jpg",
    "download": "/dl/tawleel-badr.pdf",
    "bot_id": null,
    "bot_code": "k-coloring-2",
@@ -393,7 +393,7 @@
    "channel": "both",
    "section": "المجاني",
    "id": "p26",
-   "card": "/covers/card-tawleel-badr.jpg"
+   "card": "/covers/book3d-tawleel-badr.jpg"
   },
   {
    "url": "/inside/story-1/",
@@ -647,7 +647,7 @@
    "name": "تلوين الحيوانات — كتاب تلوين مجاني (PDF، 16 صفحة تلوين)",
    "price": "مجاني",
    "price_num": 0,
-   "cover": "/covers/tawleel-hayawanat.jpg",
+   "cover": "/covers/book3d-tawleel-hayawanat.jpg",
    "download": "/dl/tawleel-hayawanat.pdf",
    "channel": "both",
    "kind": "coloring",
@@ -657,7 +657,7 @@
    "bot_price": null,
    "section": "المجاني",
    "id": "p47",
-   "card": "/covers/card-tawleel-hayawanat.jpg"
+   "card": "/covers/book3d-tawleel-hayawanat.jpg"
   }
  ]
 }
