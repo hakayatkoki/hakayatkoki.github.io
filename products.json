@@ -43,7 +43,8 @@
    "price_num": 0,
    "channel": "both",
    "section": "المجاني",
-   "id": "22"
+   "id": "22",
+   "card": "/covers/card-phonics-grade1.jpg"
   },
   {
    "url": "/badr-pack-20/",
@@ -162,7 +163,8 @@
    "price_num": 249,
    "channel": "both",
    "section": "الباقات",
-   "id": "11"
+   "id": "11",
+   "card": "/covers/card-edu-bundle.jpg"
   },
   {
    "url": "/koki-bundle/",
@@ -176,7 +178,8 @@
    "price_num": 299,
    "channel": "both",
    "section": "الباقات",
-   "id": "10"
+   "id": "10",
+   "card": "/covers/card-koki-bundle.jpg"
   },
   {
    "url": "/badr-bundle/",
@@ -190,7 +193,8 @@
    "price_num": 249,
    "channel": "both",
    "section": "الباقات",
-   "id": "9"
+   "id": "9",
+   "card": "/covers/card-badr-bundle.jpg"
   },
   {
    "url": "/menu-templates/",
@@ -219,7 +223,8 @@
    "price_num": 0,
    "channel": "both",
    "section": "المجاني",
-   "id": "21"
+   "id": "21",
+   "card": "/covers/card-free-coloring.jpg"
   },
   {
    "url": "/books/english-g1/",
