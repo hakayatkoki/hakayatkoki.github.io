@@ -1,0 +1,164 @@
+/* كتاب التلوين — غلاف ٣د + صفحات بتتقلب بالسحب.
+   هوية حكايات كوكي: ورقي، أخضر، ذهبي. */
+
+:root{
+  --paper:#FBF8F1; --paper2:#F1EAD9; --ink:#221E19; --muted:#7A6E5D;
+  --teal:#0F6B5F; --teal-d:#0A4A43; --gold:#C8A24A; --line:#E8E0D0;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{
+  margin:0;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:system-ui,-apple-system,"SF Arabic","Geeza Pro",Tahoma,Arial,sans-serif;
+  overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%;
+}
+button{font:inherit;color:inherit;cursor:pointer}
+#app{height:100%;display:flex;flex-direction:column;
+  background:radial-gradient(120% 70% at 50% 0%, #FFFDF7 0%, var(--paper) 55%, #F4EEDF 100%);}
+.screen{display:none;flex:1;min-height:0;flex-direction:column}
+.screen.on{display:flex}
+
+/* ================= الغلاف ================= */
+.cv-stage{
+  position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;
+  perspective:1000px;padding:18px 24px 4px;
+}
+/* الوش المطبوع: مسطّح وأفقي فوق الكتاب المايل */
+.face{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:calc(min(74vw,270px) - 28px);aspect-ratio:3/4;
+}
+.book{
+  position:relative;width:min(74vw,270px);aspect-ratio:3/4;
+  transform:rotateY(-19deg) rotateX(3deg);
+  transform-style:preserve-3d;
+  animation:bookIn .7s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes bookIn{from{transform:rotateY(-34deg) rotateX(6deg) translateY(14px);opacity:0}
+                  to{transform:rotateY(-17deg) rotateX(3deg) translateY(0);opacity:1}}
+.bk-front{
+  position:absolute;inset:0;border-radius:8px 16px 16px 8px;
+  background:linear-gradient(150deg,#12786a 0%,#0F6B5F 45%,#0A4A43 100%);
+  box-shadow:26px 30px 55px rgba(10,42,38,.34), 0 2px 0 rgba(255,255,255,.18) inset;
+  overflow:hidden;
+}
+.bk-frame{
+  position:absolute;inset:9px;border-radius:6px 12px 12px 6px;
+  border:2px solid rgba(200,162,74,.85);
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  padding:12px 10px 10px;gap:6px;overflow:hidden;
+  position:absolute;inset:0;
+}
+.bk-art{width:100%;flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.bk-art svg{width:100%;height:100%;max-height:100%}
+.bk-txt{flex:none;text-align:center;padding-bottom:2px}
+.bk-kicker{display:block;font-size:10px;letter-spacing:.14em;color:rgba(255,255,255,.72);font-weight:700}
+.bk-txt h1{
+  margin:2px 0 3px;font-size:23px;line-height:1.15;font-weight:800;
+  color:#FFF8E6;text-shadow:0 2px 0 rgba(0,0,0,.22);
+}
+.bk-txt p{margin:0;font-size:11px;color:rgba(255,255,255,.82);font-weight:600}
+.bk-spine{
+  position:absolute;top:0;right:0;width:15px;height:100%;
+  border-radius:0 16px 16px 0;
+  background:linear-gradient(90deg,rgba(0,0,0,.32),rgba(0,0,0,.06) 45%,rgba(255,255,255,.14));
+  transform:translateZ(-1px);
+}
+.bk-edge{
+  position:absolute;top:2.5%;left:-8px;width:20px;height:95%;
+  border-radius:5px 0 0 5px;
+  background:repeating-linear-gradient(180deg,#FFFDF8 0 3px,#E3D8C0 3px 4.4px);
+  box-shadow:-3px 6px 12px rgba(10,42,38,.22), 2px 0 0 rgba(255,255,255,.5) inset;
+  transform:translateZ(0);
+}
+.open-btn{
+  flex:none;margin:6px 40px 0;height:52px;border:0;border-radius:16px;
+  background:linear-gradient(180deg,#148073,#0F6B5F);color:#fff;font-size:16px;font-weight:800;
+  box-shadow:0 10px 22px rgba(15,107,95,.28);
+}
+.open-btn:active{transform:scale(.98)}
+.cv-note{
+  flex:none;margin:10px 24px calc(14px + var(--safe-b));text-align:center;
+  font-size:12px;color:var(--muted);line-height:1.6;
+}
+
+.cv-back{position:absolute;top:10px;right:12px;z-index:6}
+.cv-back[hidden]{display:none}
+
+/* ================= الكتاب ================= */
+.hd{flex:none;display:flex;align-items:center;gap:10px;padding:10px 14px 6px}
+.hd h2{flex:1;margin:0;font-size:16px;font-weight:800;text-align:center}
+.pg{flex:none;font-size:12px;font-weight:800;color:var(--teal-d);background:rgba(15,107,95,.10);
+  padding:5px 10px;border-radius:10px;direction:ltr;display:inline-flex;flex-direction:row;
+  align-items:center;gap:3px}
+.pg bdi{font-style:normal}
+.ico{
+  flex:none;width:42px;height:42px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;display:flex;align-items:center;justify-content:center;color:var(--teal-d);padding:0;
+}
+.ico:active{transform:scale(.96)}
+
+.viewport{
+  flex:1;min-height:0;position:relative;overflow:hidden;
+  perspective:1400px;perspective-origin:50% 45%;touch-action:none;
+  margin:0 10px;
+}
+.track{position:absolute;inset:0}
+.leaf{
+  position:absolute;inset:0;
+  transform-origin:100% 50%;
+  backface-visibility:hidden;
+  transition:transform .52s cubic-bezier(.32,.06,.24,1);
+  background:#fff;border-radius:14px;border:1px solid var(--line);
+  box-shadow:0 10px 26px rgba(34,30,25,.13);
+  display:flex;align-items:center;justify-content:center;
+  padding:8px;overflow:hidden;
+}
+.leaf.drag{transition:none}
+.leaf svg{width:100%;height:100%;display:block;touch-action:none}
+.leaf .shade{
+  position:absolute;inset:0;border-radius:14px;pointer-events:none;opacity:0;
+  background:linear-gradient(90deg,rgba(34,30,25,.26),rgba(34,30,25,0) 45%),
+             linear-gradient(270deg,rgba(34,30,25,.12),rgba(34,30,25,0) 22%);
+}
+.rg{stroke:#2B2620;stroke-width:13;stroke-linejoin:round;stroke-linecap:round;cursor:pointer}
+.ln{fill:none;stroke:#2B2620;stroke-width:13;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+
+.palette{flex:none;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 12px 6px}
+.sw{height:40px;border-radius:13px;border:2px solid rgba(34,30,25,.10);padding:0;
+  box-shadow:inset 0 -2px 0 rgba(0,0,0,.06)}
+.sw.on{border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,107,95,.22)}
+.sw:active{transform:scale(.94)}
+.tools{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+  padding:0 12px calc(10px + var(--safe-b))}
+.tb{height:48px;border-radius:15px;border:1px solid var(--line);background:#fff;
+  display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:800;color:var(--teal-d);padding:0}
+.tb svg{width:18px;height:18px;flex:none}
+.tb:active{transform:scale(.97)}
+.tb.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.tb.gold{background:var(--gold);border-color:var(--gold);color:#3B2C08}
+.tb:disabled{opacity:.42}
+
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(20,17,12,.62);display:flex;align-items:center;justify-content:center;padding:18px}
+.sheet[hidden]{display:none}
+.sheet-card{width:100%;max-width:360px;background:#fff;border-radius:22px;padding:16px;
+  display:flex;flex-direction:column;align-items:center;gap:12px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.sheet-card p{margin:0;font-size:13.5px;line-height:1.6;text-align:center}
+.sheet-card img{width:100%;max-height:52vh;object-fit:contain;border-radius:14px;border:1px solid var(--line);
+  -webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
+.sheet-card .ok{width:100%;height:48px;border:0;border-radius:15px;background:var(--teal);color:#fff;font-weight:800;font-size:15px}
+
+@media (max-height:700px){
+  .book{width:min(60vw,220px)}
+  .face{width:calc(min(60vw,220px) - 24px)}
+  .bk-txt h1{font-size:19px}
+  .sw{height:34px}
+  .tb{height:44px}
+}
+
+/* [koki-safe] شريط سفاري السفلي — 60px فوق المنطقة الآمنة + سكرول بدل القطع */
+html{height:100vh;height:100dvh}
+body{height:100vh;height:100dvh;min-height:100vh;min-height:100dvh;box-sizing:border-box;
+  overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;
+  padding-bottom:calc(env(safe-area-inset-bottom,0px) + 60px)}
+#root,.screen,#app{min-height:0}

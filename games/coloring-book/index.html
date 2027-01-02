@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0F6B5F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>كتاب التلوين — حكايات كوكي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ===== الغلاف ===== -->
+  <section id="cover" class="screen on">
+    <button id="cvBack" class="ico cv-back" type="button" aria-label="رجوع" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="cv-stage">
+      <div class="book" id="book3d">
+        <div class="bk-edge"></div>
+        <div class="bk-front"></div>
+        <div class="bk-spine"></div>
+      </div>
+      <div class="face">
+        <div class="bk-frame">
+          <div class="bk-art" id="coverArt"></div>
+          <div class="bk-txt">
+            <span class="bk-kicker">حكايات كوكي</span>
+            <h1>كتاب التلوين</h1>
+            <p>١٠ صفحات — الوّنها بصُباعك</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button id="open" class="open-btn" type="button">افتح الكتاب</button>
+    <p class="cv-note">اسحب بإصبعك من الشمال لليمين لتقلب الصفحة</p>
+  </section>
+
+  <!-- ===== الكتاب ===== -->
+  <section id="book" class="screen">
+    <header class="hd">
+      <button id="toCover" class="ico" type="button" aria-label="الغلاف">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <h2 id="pageName">—</h2>
+      <span class="pg" id="pageNo"><bdi>١</bdi><bdi>/</bdi><bdi>٣</bdi></span>
+    </header>
+
+    <div class="viewport" id="viewport">
+      <div class="track" id="track"></div>
+    </div>
+
+    <div class="palette" id="palette"></div>
+
+    <div class="tools">
+      <button id="undo" class="tb" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H15a5 5 0 0 1 0 10H8M9 7L5 11l4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        تراجع
+      </button>
+      <button id="erase" class="tb" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15l7-7a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 3l-4 4H8l-4-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 20l6-6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+        ممحاة
+      </button>
+      <button id="save" class="tb gold" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        حفظ
+      </button>
+    </div>
+  </section>
+
+  <div id="saved" class="sheet" hidden>
+    <div class="sheet-card">
+      <p id="savedTxt">الصورة اتحفظت في جهازك.</p>
+      <img id="savedImg" alt="صورة التلوين">
+      <button id="savedOk" class="ok" type="button">تمام</button>
+    </div>
+  </div>
+
+</div>
+<script src="art.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
