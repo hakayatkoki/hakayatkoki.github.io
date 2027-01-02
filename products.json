@@ -1,5 +1,5 @@
 {
- "count": 26,
+ "count": 46,
  "products": [
   {
    "url": "/free/clock-g1/",
@@ -10,7 +10,8 @@
    "bot_code": "k-clock",
    "bot_name": "كتاب الساعة — الصف الأول (٤٤ صفحة)",
    "bot_price": "0",
-   "price_num": 0
+   "price_num": 0,
+   "channel": "site"
   },
   {
    "url": "/books/clock-g1/",
@@ -21,7 +22,8 @@
    "bot_code": "k-clock-en",
    "bot_name": "كتاب الساعة بالإنجليزي — الصف الأول (٤٤ صفحة)",
    "bot_price": "50",
-   "price_num": 50
+   "price_num": 50,
+   "channel": "site"
   },
   {
    "url": "/phonics-grade1/",
@@ -32,7 +34,8 @@
    "bot_code": "k-phonics",
    "bot_name": "الصوتيات — مجانًا",
    "bot_price": "0",
-   "price_num": 0
+   "price_num": 0,
+   "channel": "site"
   },
   {
    "url": "/badr-pack-20/",
@@ -43,7 +46,8 @@
    "bot_code": "k-pack",
    "bot_name": "حزمة أنشطة بدر ٤ لـ٧ سنين (٢٠ صفحة)",
    "bot_price": 99,
-   "price_num": 99
+   "price_num": 99,
+   "channel": "site"
   },
   {
    "url": "/badr-pack-6-9/",
@@ -54,7 +58,8 @@
    "bot_code": "k-pack-69",
    "bot_name": "حزمة أنشطة بدر ٦ لـ٩ سنين (١٨ صفحة)",
    "bot_price": 99,
-   "price_num": 99
+   "price_num": 99,
+   "channel": "site"
   },
   {
    "url": "/reading-workbook/",
@@ -65,7 +70,8 @@
    "bot_code": "k-reading",
    "bot_name": "مذكرة تأسيس القراءة والكتابة (٣٦ صفحة)",
    "bot_price": 129,
-   "price_num": 129
+   "price_num": 129,
+   "channel": "site"
   },
   {
    "url": "/coloring-book/",
@@ -76,7 +82,8 @@
    "bot_code": "k-coloring",
    "bot_name": "كتاب تلوين للأطفال (٢٦ صفحة، ٢٤ رسمة)",
    "bot_price": 119,
-   "price_num": 119
+   "price_num": 119,
+   "channel": "site"
   },
   {
    "url": "/horofi/",
@@ -87,7 +94,8 @@
    "bot_code": "k-workbook",
    "bot_name": "حروفي الأولى، الدفتر الكامل (33 صفحة)",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "site"
   },
   {
    "url": "/badr-game/",
@@ -98,7 +106,8 @@
    "bot_code": "k-game",
    "bot_name": "بدر ينوّر البحر",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "both"
   },
   {
    "url": "/badr-story/",
@@ -109,7 +118,8 @@
    "bot_code": "k-story",
    "bot_name": "بدر في البحر العميق، الحكاية",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "site"
   },
   {
    "url": "/edu-bundle/",
@@ -120,7 +130,8 @@
    "bot_code": "k-edu-249",
    "bot_name": "الباقة التعليمية، حروفي الأولى ولعبة بدر",
    "bot_price": 249,
-   "price_num": 249
+   "price_num": 249,
+   "channel": "site"
   },
   {
    "url": "/koki-bundle/",
@@ -131,7 +142,8 @@
    "bot_code": "k-bundle-299",
    "bot_name": "باقة كوكي الكاملة، المذكرة والتلوين وحزمة الأنشطة",
    "bot_price": 299,
-   "price_num": 299
+   "price_num": 299,
+   "channel": "site"
   },
   {
    "url": "/badr-bundle/",
@@ -142,7 +154,8 @@
    "bot_code": "k-bundle",
    "bot_name": "باقة بدر الكاملة، لعبة وحكاية وأنشطة وكراسة",
    "bot_price": "249",
-   "price_num": 249
+   "price_num": 249,
+   "channel": "site"
   },
   {
    "url": "/menu-templates/",
@@ -153,7 +166,8 @@
    "bot_code": "k-menu-149",
    "bot_name": "قوالب منيو ولوجو عربي",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "site"
   },
   {
    "url": "/free-coloring/",
@@ -164,7 +178,8 @@
    "bot_code": "k-free",
    "bot_name": "ورقة تلوين مجانية",
    "bot_price": "0",
-   "price_num": 0
+   "price_num": 0,
+   "channel": "site"
   },
   {
    "url": "/books/english-g1/",
@@ -175,7 +190,8 @@
    "bot_code": "k-english",
    "bot_name": "كتاب الإنجليزي — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
-   "price_num": 50
+   "price_num": 50,
+   "channel": "site"
   },
   {
    "url": "/books/german-g1/",
@@ -186,7 +202,8 @@
    "bot_code": "k-german",
    "bot_name": "كتاب الألماني — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
-   "price_num": 50
+   "price_num": 50,
+   "channel": "site"
   },
   {
    "url": "/books/french-g1/",
@@ -197,7 +214,8 @@
    "bot_code": "k-french",
    "bot_name": "كتاب الفرنسي — الصف الأول (٤٣ صفحة)",
    "bot_price": "50",
-   "price_num": 50
+   "price_num": 50,
+   "channel": "site"
   },
   {
    "url": "/books/arabic-g1/",
@@ -208,7 +226,8 @@
    "bot_code": "k-arabic",
    "bot_name": "كتاب العربي — تأسيس الصف الأول (٤٤ صفحة)",
    "bot_price": "50",
-   "price_num": 50
+   "price_num": 50,
+   "channel": "site"
   },
   {
    "url": "/books/science-g1/",
@@ -219,7 +238,8 @@
    "bot_code": "k-science",
    "bot_name": "كتاب العلوم — الصف الأول (٤٤ صفحة)",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "site"
   },
   {
    "url": "/books/discovery-g1/",
@@ -230,7 +250,8 @@
    "bot_code": "k-discovery",
    "bot_name": "كتاب اكتشف — الصف الأول (٤٤ صفحة)",
    "bot_price": "149",
-   "price_num": 149
+   "price_num": 149,
+   "channel": "site"
   },
   {
    "url": "/books/tawleel-huruf/",
@@ -242,7 +263,8 @@
    "bot_name": "تلوين الحروف — كتاب تلوين عربي للأطفال (28 صفحة تلوين)",
    "bot_price": "0",
    "price_num": 0,
-   "download": "/dl/tawleel-huruf.pdf"
+   "download": "/dl/tawleel-huruf.pdf",
+   "channel": "site"
   },
   {
    "url": "/books/tawleel-arqam/",
@@ -254,7 +276,8 @@
    "bot_name": "تلوين الأرقام والعد — كتاب تلوين مجاني (10 صفحات تلوين)",
    "bot_price": "0",
    "price_num": 0,
-   "download": "/dl/tawleel-arqam.pdf"
+   "download": "/dl/tawleel-arqam.pdf",
+   "channel": "site"
   },
   {
    "url": "/sleep-stories/",
@@ -265,18 +288,22 @@
    "bot_id": "12",
    "bot_code": "k-sleep10",
    "bot_name": "قصص ما قبل النوم، باكدج 10 حكايات (PDF + 10 تسجيلات صوتية)",
-   "bot_price": "199"
+   "bot_price": "199",
+   "channel": "site"
   },
   {
-   "url": "https://hakayatkoki-app.surge.sh/games/coloring/index.html",
+   "url": "/inside/coloring/",
    "name": "كتاب التلوين التفاعلي — جوّه الأبليكيشن، مجاني",
    "price": "مجاني",
    "price_num": 0,
-   "cover": "/covers/coloring-book.png",
+   "cover": "",
    "bot_id": null,
    "bot_code": null,
    "bot_name": null,
-   "bot_price": null
+   "bot_price": null,
+   "channel": "app",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/coloring/index.html",
+   "kind": "coloring"
   },
   {
    "url": "/books/tawleel-badr/",
@@ -288,7 +315,228 @@
    "bot_id": null,
    "bot_code": null,
    "bot_name": null,
-   "bot_price": null
+   "bot_price": null,
+   "channel": "site"
+  },
+  {
+   "url": "/inside/story-1/",
+   "name": "الحوت الصغير والضوء في القاع",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/01/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-2/",
+   "name": "نجمة البحر اللي ما لقيتش مكانها",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/02/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-3/",
+   "name": "السلحفاة اللي مشيت على مهلها",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/03/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-4/",
+   "name": "قنديل البحر اللي خاف ينوّر",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/04/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-5/",
+   "name": "النورس اللي استنى الريح",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/05/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-6/",
+   "name": "السلطعون اللي إدّى صدفته",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/06/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-7/",
+   "name": "الصدفة اللي حفظت الهمسة",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/07/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-8/",
+   "name": "حصاة بدر الصغيرة",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/08/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-9/",
+   "name": "بدر والسمكة اللي اتأخرت",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/09/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/story-10/",
+   "name": "الليلة اللي نام فيها البحر",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "https://hakayatkoki-app.surge.sh/art/10/1.jpg",
+   "app_url": "https://hakayatkoki-app.surge.sh",
+   "channel": "app",
+   "kind": "story",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-letters/",
+   "name": "لعبة الحروف",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/letters/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-letters-ar/",
+   "name": "لعبة الحروف العربية",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/letters-ar/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-clock/",
+   "name": "لعبة الساعة",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/clock/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-badr/",
+   "name": "لعبة بدر",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/badr/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-letters-word/",
+   "name": "الحروف والكلمات",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/letters-word/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-letters-word-en/",
+   "name": "Letters & Words",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/letters-word-en/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-teddy-jigsaw/",
+   "name": "بازل الدبدوب",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/teddy-jigsaw/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-teddy-jigsaw-en/",
+   "name": "Teddy Jigsaw",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/teddy-jigsaw-en/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/game-coloring/",
+   "name": "كتاب التلوين",
+   "price": "جوه التطبيق",
+   "price_num": 0,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/games/coloring/index.html",
+   "channel": "app",
+   "kind": "game",
+   "bot_code": null
+  },
+  {
+   "url": "/inside/subscription/",
+   "name": "الاشتراك الشهري — تطبيق حكايات كوكي",
+   "price": "100 ج.م في الشهر",
+   "price_num": 100,
+   "cover": "",
+   "app_url": "https://hakayatkoki-app.surge.sh/subscribe/",
+   "channel": "app",
+   "kind": "subscription",
+   "bot_code": null
   }
  ]
 }
