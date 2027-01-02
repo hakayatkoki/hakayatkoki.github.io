@@ -630,19 +630,6 @@
    "id": "app-inside-game-teddy-jigsaw-en"
   },
   {
-   "url": "/inside/game-coloring/",
-   "name": "كتاب التلوين",
-   "price": "جوه التطبيق",
-   "price_num": 0,
-   "cover": "/covers/app-coloring.jpg",
-   "app_url": "https://hakayatkoki-app.surge.sh/games/coloring/index.html",
-   "channel": "app",
-   "kind": "game",
-   "bot_code": null,
-   "section": "جوه التطبيق",
-   "id": "app-inside-game-coloring"
-  },
-  {
    "url": "/inside/subscription/",
    "name": "الاشتراك الشهري — تطبيق حكايات كوكي",
    "price": "100 ج.م في الشهر",
