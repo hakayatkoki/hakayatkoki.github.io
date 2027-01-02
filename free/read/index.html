@@ -67,7 +67,7 @@ var DOCS={
   clock:{t:'الساعة — الصف الأول (كتاب الوقت كامل)',n:44,f:'/free/clock-grade1-book.pdf',p:'/free/read/clock/p-',ext:'.jpg'}
 };
 var qs=new URLSearchParams(location.search);
-var SLUGS={ 'science-g1':1,'discovery-g1':1,'arabic-g1':1,'english-g1':1,'tawleel-huruf':1,'tawleel-arqam':1,'tawleel-badr':1,'tawleel-hayawanat':1 };
+var SLUGS={ 'science-g1':1,'discovery-g1':1,'arabic-g1':1,'english-g1':1,'tawleel-huruf':1,'tawleel-arqam':1,'tawleel-badr':1,'tawleel-hayawanat':1,'german-g1':1,'french-g1':1 };
 var qdoc=qs.get('doc')||'';
 if(SLUGS[qdoc]){var qp=qs.get('p');location.replace('/free/read/'+qdoc+'/'+(qp?('?p='+qp):''));}
 var key=(qs.get('doc')||'book');

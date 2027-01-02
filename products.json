@@ -239,7 +239,8 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "7",
-   "card": "/covers/book3d-german-g1.jpg"
+   "card": "/covers/book3d-german-g1.jpg",
+   "download": "/dl/german-grade1.pdf"
   },
   {
    "url": "/books/french-g1/",
@@ -254,7 +255,8 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "8",
-   "card": "/covers/book3d-french-g1.jpg"
+   "card": "/covers/book3d-french-g1.jpg",
+   "download": "/dl/french-grade1.pdf"
   },
   {
    "url": "/books/tawleel-huruf/",
