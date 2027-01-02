@@ -56,31 +56,90 @@ footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;
 </script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/">حكايات كوكي</a><nav><a class="appnav" href="/app/"><img src="/assets/app-icon-96.png" alt="" width="20" height="20" style="width:20px;height:20px;border-radius:5px;vertical-align:-4px;margin-inline-end:6px">التطبيق مجاني</a><a href="/free/">مجاني</a><a href="/products/">المنتجات</a><a href="/packages/">الباقات</a><a class="on" href="/games/">الألعاب</a><a href="/blog/">المدونة</a><a href="/about/">عن المدونة</a></nav></div></header>
+<header><div class="wrap"><a class="homeico" href="/" aria-label="الرئيسية — حكايات كوكي" title="الرئيسية" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;color:inherit;text-decoration:none;vertical-align:middle;border-radius:10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg></a><a class="brand" href="/">حكايات كوكي</a><nav><a class="appnav" href="/app/"><img src="/assets/app-icon-96.png" alt="" width="20" height="20" style="width:20px;height:20px;border-radius:5px;vertical-align:-4px;margin-inline-end:6px">التطبيق مجاني</a><a href="/free/">مجاني</a><a href="/products/">المنتجات</a><a href="/packages/">الباقات</a><a class="on" href="/games/">الألعاب</a><a href="/blog/">المدونة</a><a href="/about/">عن المدونة</a></nav></div></header>
 <main>
 <h1>متجر الألعاب</h1>
 <p class="lead">ألعاب أطفال من صنعنا، بتشتغل في المتصفح على الموبايل والتابلت والكمبيوتر — من غير تحميل ولا تثبيت. مفيش إعلانات، ومفيش مشتريات جوه اللعبة.</p>
 
 <div class="grid">
-  <article class="game">
-    <img src="/covers/badr-card-ar.png" alt="لعبة بدر ينوّر البحر — كارت اللعبة" width="1200" height="630">
+<article class="game" id="game-letters">
     <div class="body">
-      <h2>بدر ينوّر البحر</h2>
-      <p class="desc">اسبح مع بدر في 18 مرحلة تحت البحر، اجمع اللؤلؤ المضيء وابعد عن الظلام. لعبة للأطفال من 4 إلى 7 سنين: إصبع واحد للتحريك، وضغطة للانطلاق، والنجوم وأفضل نتيجة بيتحفظوا.</p>
-      <p class="meta">18 مرحلة · عربي وإنجليزي · من 4 لـ 7 سنين · من غير نت</p>
-      <p class="price">مجانية جوّه التطبيق</p>
-      <a class="btn btn-play" href="/games/badr/">▶ العب في المتصفح</a>
-      <a class="btn btn-buy" href="https://hakayatkoki-app.surge.sh/">افتح التطبيق — مجانًا</a>
-      <a class="btn-more" href="/badr-game/">تفاصيل اللعبة والمراحل</a>
+      <h2>الحروف</h2>
+      <p class="desc">الطفل يشوف الحرف ويلمس الصورة اللي بتبدأ بيه، مع النطق والصوت — تدريب على الحروف واحد واحد.</p>
+      <p class="meta">٤–٦ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/letters/" target="_blank" rel="noopener">▶ العب</a>
     </div>
   </article>
-  <article class="game">
+<article class="game" id="game-letters-ar">
+    <div class="body">
+      <h2>الحروف العربية</h2>
+      <p class="desc">الحروف العربية بأشكالها في أول ووسط وآخر الكلمة، بلعب وسمع ونطق.</p>
+      <p class="meta">٤–٧ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/letters-ar/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-letters-word">
+    <div class="body">
+      <h2>الحروف والكلمات</h2>
+      <p class="desc">يكوّن كلمات من الحروف: يلمس الحرف ويحطه في مكانه ويقرأ الكلمة.</p>
+      <p class="meta">٥–٧ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/letters-word/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-letters-word-en">
+    <div class="body">
+      <h2>Letters & Words</h2>
+      <p class="desc">The same word-building game in English: pick the letters, build the word, hear it read.</p>
+      <p class="meta">5–7 years · English · works offline</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/letters-word-en/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-teddy">
+    <div class="body">
+      <h2>بازل الدبدوب</h2>
+      <p class="desc">بازل قطع للدبدوب: يركّب الصورة قطعة قطعة، من ٤ قطع لحد ١٢.</p>
+      <p class="meta">٣–٦ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/teddy-jigsaw/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-teddy-en">
+    <div class="body">
+      <h2>Teddy Jigsaw</h2>
+      <p class="desc">Teddy jigsaw in English — drag the pieces and finish the picture.</p>
+      <p class="meta">3–6 years · English · works offline</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/teddy-jigsaw-en/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-badr">
+    <div class="body">
+      <h2>بدر ينوّر البحر</h2>
+      <p class="desc">اسبح مع بدر في ١٨ مرحلة تحت البحر، اجمع اللؤلؤ المضيء وابعد عن الظلام. إصبع واحد للتحريك وضغطة للانطلاق.</p>
+      <p class="meta">١٨ مرحلة · عربي وإنجليزي · ٤–٧ سنين</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/badr/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-coloring">
+    <div class="body">
+      <h2>لعبة التلوين</h2>
+      <p class="desc">٨ رسومات يلوّنها الطفل بإيده (نجمة، حوت، أرنب، بدر، بالونة، سمكة، زهرة، قطة) والألوان بتتحفظ.</p>
+      <p class="meta">٣–٧ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/coloring/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-coloring-book">
+    <div class="body">
+      <h2>كتاب التلوين (١٠ صفحات)</h2>
+      <p class="desc">كتاب تلوين تفاعلي ١٠ صفحات: يلوّن على الشاشة أو يطبع الصفحة ويلوّن بالورق.</p>
+      <p class="meta">٤–٧ سنين · عربي · من غير نت</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/coloring-book/" target="_blank" rel="noopener">▶ العب</a>
+    </div>
+  </article>
+<article class="game" id="game-clock">
     <div class="body">
       <h2>لعبة الساعة</h2>
-      <p class="desc">الطفل بيشوف الساعة ويحرّك العقارب بنفسه، وأول ما يظبط الوقت الساعة بتنطق الوقت. بيختار لغة الساعة — أرقام ونُطق — عربي أو إنجليزي أو ألماني أو فرنساوي.</p>
-      <p class="meta">4 لغات · عربي وإنجليزي وألماني وفرنساوي · من غير نت</p>
-      <p class="price">مجانًا</p>
-      <a class="btn btn-play" href="/games/clock/">▶ العب في المتصفح — مجانًا</a>
+      <p class="desc">الطفل يحرّك عقارب الساعة ويظبط الوقت، والساعة بتنطق الوقت بصوتها — بأربع لغات.</p>
+      <p class="meta">٤ لغات: عربي وإنجليزي وألماني وفرنساوي · ٥–٨ سنين</p>
+      <a class="btn btn-play" href="https://hakayatkoki-app.surge.sh/games/clock/" target="_blank" rel="noopener">▶ العب</a>
     </div>
   </article>
 </div>
