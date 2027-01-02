@@ -122,21 +122,6 @@
    "card": "/covers/book3d-horofi.jpg"
   },
   {
-   "url": "/badr-game/",
-   "name": "بدر ينوّر البحر — 18 مرحلة",
-   "price": "149 ج.م",
-   "cover": "/covers/book3d-badr-game.jpg",
-   "bot_id": "19",
-   "bot_code": "k-game",
-   "bot_name": "بدر ينوّر البحر",
-   "bot_price": "149",
-   "price_num": 149,
-   "channel": "both",
-   "section": "الألعاب",
-   "id": "19",
-   "card": "/covers/book3d-badr-game.jpg"
-  },
-  {
    "url": "/badr-story/",
    "name": "بدر في البحر العميق — الحكاية (PDF وصوت)",
    "price": "149 ج.م",
