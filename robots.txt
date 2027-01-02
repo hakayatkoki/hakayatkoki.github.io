@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hakayatkoki.github.io/sitemap.xml
+Sitemap: https://hakayatkoki.surge.sh/sitemap.xml
