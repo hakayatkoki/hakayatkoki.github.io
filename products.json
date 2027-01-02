@@ -20,7 +20,7 @@
    "url": "/books/clock-g1/",
    "name": "Telling Time — كتاب الوقت بالإنجليزي",
    "price": "50 ج.م",
-   "cover": "/covers/clock-en.jpg",
+   "cover": "/covers/book3d-clock-en.jpg",
    "bot_id": "5",
    "bot_code": "k-clock-en",
    "bot_name": "كتاب الساعة بالإنجليزي — الصف الأول (٤٤ صفحة)",
@@ -29,7 +29,7 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "5",
-   "card": "/covers/card-clock-en.jpg"
+   "card": "/covers/book3d-clock-en.jpg"
   },
   {
    "url": "/phonics-grade1/",
@@ -230,7 +230,7 @@
    "url": "/books/english-g1/",
    "name": "الإنجليزي — الصف الأول، كتاب واحد (English 1)",
    "price": "50 ج.م",
-   "cover": "/covers/english-g1.jpg",
+   "cover": "/covers/book3d-english-g1.jpg",
    "bot_id": "6",
    "bot_code": "k-english",
    "bot_name": "كتاب الإنجليزي — الصف الأول (٤٣ صفحة)",
@@ -239,7 +239,7 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "6",
-   "card": "/covers/card-english-g1.jpg"
+   "card": "/covers/book3d-english-g1.jpg"
   },
   {
    "url": "/books/german-g1/",
@@ -275,7 +275,7 @@
    "url": "/books/arabic-g1/",
    "name": "العربي — تأسيس الصف الأول، كتاب واحد",
    "price": "50 ج.م",
-   "cover": "/covers/arabic-g1.jpg",
+   "cover": "/covers/book3d-arabic-g1.jpg",
    "bot_id": "3",
    "bot_code": "k-arabic",
    "bot_name": "كتاب العربي — تأسيس الصف الأول (٤٤ صفحة)",
@@ -284,13 +284,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "3",
-   "card": "/covers/card-arabic-g1.jpg"
+   "card": "/covers/book3d-arabic-g1.jpg"
   },
   {
    "url": "/books/science-g1/",
    "name": "العلوم — الصف الأول — عالمي وأنا أستكشفه",
    "price": "149 ج.م",
-   "cover": "/covers/science-g1.jpg",
+   "cover": "/covers/book3d-science-g1.jpg",
    "bot_id": "1",
    "bot_code": "k-science",
    "bot_name": "كتاب العلوم — الصف الأول (٤٤ صفحة)",
@@ -299,13 +299,13 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "1",
-   "card": "/covers/card-science-g1.jpg"
+   "card": "/covers/book3d-science-g1.jpg"
   },
   {
    "url": "/books/discovery-g1/",
    "name": "اكتشف — الصف الأول — أنا والعالم من حولي",
    "price": "149 ج.م",
-   "cover": "/covers/discovery-g1.jpg",
+   "cover": "/covers/book3d-discovery-g1.jpg",
    "bot_id": "2",
    "bot_code": "k-discovery",
    "bot_name": "كتاب اكتشف — الصف الأول (٤٤ صفحة)",
@@ -314,7 +314,7 @@
    "channel": "both",
    "section": "كتب الصف الأول",
    "id": "2",
-   "card": "/covers/card-discovery-g1.jpg"
+   "card": "/covers/book3d-discovery-g1.jpg"
   },
   {
    "url": "/books/tawleel-huruf/",
