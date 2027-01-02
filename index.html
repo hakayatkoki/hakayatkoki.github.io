@@ -131,6 +131,8 @@ nav a.appnav{font-weight:inherit}
 .apppromo-price{margin:10px 0 0!important;font-size:15px!important;color:#f7e3a6!important}
 .apppromo-price b{font-size:21px;color:#fff}
 .allres{display:block;text-align:center;padding:14px 10px;font-weight:700;color:#0f6b5f;text-decoration:none}
+#cartFab{position:fixed;inset-inline-end:14px;bottom:74px;background:#0f6b5f;color:#fff;border-radius:999px;padding:12px 16px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.22);z-index:60;font-size:16px}
+#cartFab .n{background:#c8a24a;color:#221f1c;border-radius:999px;padding:1px 7px;margin-inline-start:4px;font-size:14px}
 </style>
 </head>
 <body>
@@ -428,5 +430,6 @@ document.addEventListener('DOMContentLoaded',function(){
 (function(){var v=document.getElementById('whaleVideo');if(!v)return;
 v.addEventListener('loadedmetadata',function(){try{if(v.currentTime<0.05)v.currentTime=0.3;}catch(e){}},{once:true});})();
 </script>
+<script src="/cart.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سلة الطلبات | حكايات كوكي</title>
+<meta name="description" content="سلة طلبات حكايات كوكي: اجمع اللي عايزه وشوف الإجمالي، وابعت الطلب كله للبوت على تليجرام بكود واحد.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://hakayatkoki.github.io/cart/">
+<style>
+:root{--teal:#0f6b5f;--gold:#c8a24a;--ink:#221f1c;--paper:#fbf8f1;--line:#e4ddcf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.85;font-size:17px}
+a{color:#0b5a50}
+header{background:var(--teal);color:#fff;padding:14px 16px}
+header .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:20px;color:#fff;text-decoration:none;letter-spacing:.2px}
+nav a{color:#eaf3f1;text-decoration:none;margin-inline-start:14px;font-size:15px}
+nav a:hover{text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:27px;line-height:1.4;margin:.2em 0 .5em}
+h2{font-size:22px;margin:1.4em 0 .4em;color:#124}
+h3{font-size:19px;margin:1.2em 0 .3em}
+p{margin:.7em 0}
+ul,ol{padding-inline-start:1.3em}
+img{max-width:100%;height:auto}
+a.btn,.btn{display:inline-block;background:var(--teal);color:#fff!important;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700;margin:8px 6px 8px 0}
+a.btn:hover{background:#0b5449}
+.gold{background:var(--gold);color:#241f16!important}
+.gold:hover{background:#b28f3c}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.card h2,.card h3{margin-top:0}
+.price{font-weight:800;color:var(--teal)}
+.meta{color:#6b6257;font-size:14px}
+footer{background:#0b3f38;color:#cfe0dc;padding:26px 16px;font-size:14px}
+footer a{color:#e9d9a8;text-decoration:none}
+footer .wrap{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.note{background:#fdf3d9;border:1px solid #eadcae;border-radius:12px;padding:12px 14px;font-size:15px}
+</style>
+
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">حكايات كوكي</a><nav><a class="appnav" href="/app/"><img src="/assets/app-icon-96.png" alt="" width="20" height="20" style="width:20px;height:20px;border-radius:5px;vertical-align:-4px;margin-inline-end:6px">التطبيق مجاني</a><a href="/free/">مجاني</a><a href="/products/">المنتجات</a><a href="/packages/">الباقات</a><a href="/games/">الألعاب</a><a href="/blog/">المدونة</a><a href="/about/">عن المدونة</a></nav></div></header>
+
+<style>
+.crow{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.crow .nm{flex:1;min-width:0;font-weight:700}
+.crow .pr{color:var(--teal);font-weight:700;white-space:nowrap}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:34px;height:34px;border:1.5px solid var(--line);background:#fff;border-radius:9px;font:inherit;font-weight:700;cursor:pointer;line-height:1}
+.qty span{min-width:22px;text-align:center;font-weight:700}
+.rm{border:0;background:none;color:#a33;font:inherit;cursor:pointer;font-size:14px}
+.tot{display:flex;justify-content:space-between;font-size:19px;font-weight:700;padding:16px 0 6px}
+.fld{display:block;margin:0 0 12px}
+.fld span{display:block;font-size:14px;color:#6b6459;margin:0 0 4px}
+.fld input,.fld textarea{width:100%;font:inherit;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff}
+.cta{display:block;width:100%;text-align:center;font:inherit;font-weight:700;padding:15px;border:0;border-radius:14px;background:var(--teal);color:#fff;text-decoration:none;margin:14px 0 8px;cursor:pointer}
+.cta[disabled]{opacity:.45;cursor:not-allowed}
+.code{font-family:monospace;direction:ltr;text-align:left;background:#f3ede1;border-radius:10px;padding:10px 12px;font-size:13px;word-break:break-all}
+.note{font-size:14px;color:#6b6459}
+.err{color:#a33;font-weight:700;font-size:15px;margin:8px 0}
+.empty{padding:26px 0;color:#6b6459}
+</style>
+<main>
+<h1>سلة الطلبات</h1>
+<p class="note">اجمع اللي عايزه، وشوف الإجمالي، وبعدها ابعت الطلب كله للبوت على تليجرام بكود واحد. الدفع فودافون كاش أو توصيل — من غير دفع أونلاين.</p>
+<div id="items"></div>
+<div id="summary" hidden>
+  <div class="tot"><span>الإجمالي</span><span id="total">0 ج.م</span></div>
+  <p class="note">الكمية للفاتورة — البوت بيبعت ملف كل صنف مرة واحدة.</p>
+  <label class="fld"><span>الاسم</span><input id="nm" autocomplete="name" placeholder="اسمك"></label>
+  <label class="fld"><span>تليفون (واتساب/تليجرام)</span><input id="ph" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+  <label class="fld"><span>العنوان أو «توصيل على تليجرام»</span><input id="ad" autocomplete="street-address" placeholder="المدينة والشارع، أو تليجرام"></label>
+  <div id="err" class="err" hidden></div>
+  <a id="send" class="cta" href="#" target="_blank" rel="noopener">ابعت الطلب على تليجرام</a>
+  <button id="copy" class="cta" style="background:#fff;color:#0f6b5f;border:1.5px solid var(--teal)">انسخ ملخص الطلب</button>
+  <p class="note" style="margin-top:10px">كود الطلب: <span id="code" class="code"></span></p>
+  <p class="note">البوت بيأكد الأصناف والإجمالي من الكتالوج بتاعه، ولو فيه فرق بيصحّحه لك قبل الدفع.</p>
+</div>
+</main>
+<script src="/cart.js"></script>
+<script>
+(function(){
+  var itemsEl=document.getElementById('items'), sumEl=document.getElementById('summary');
+  var totalEl=document.getElementById('total'), sendEl=document.getElementById('send'), codeEl=document.getElementById('code');
+  var errEl=document.getElementById('err'), copyEl=document.getElementById('copy');
+  function money(n){return n+' ج.م'}
+  function render(){
+    window.KokiCart.loadCatalog().then(function(){
+      var lines=window.KokiCart.lines();
+      if(!lines.length){ itemsEl.innerHTML='<p class="empty">السلة فاضية. <a href="/products/">شوف المنتجات</a> وابدأ تضيف.</p>'; sumEl.hidden=true; return }
+      sumEl.hidden=false;
+      itemsEl.innerHTML=lines.map(function(l){
+        return '<div class="crow"><span class="nm">'+l.name+'</span>'+
+          '<span class="qty"><button data-dec="'+l.id+'" aria-label="قلل">−</button><span>'+l.qty+'</span><button data-inc="'+l.id+'" aria-label="زود">+</button></span>'+
+          '<span class="pr">'+money(l.price*l.qty)+'</span>'+
+          '<button class="rm" data-rm="'+l.id+'">احذف</button></div>';
+      }).join('');
+      totalEl.textContent=money(window.KokiCart.total());
+      var o=window.KokiCart.orderLink();
+      codeEl.textContent=o.code;
+      sendEl.href=o.url;
+      var okLen=o.length<=64;
+      sendEl.toggleAttribute('disabled',!okLen);
+      errEl.hidden=okLen;
+      if(!okLen) errEl.textContent='الطلب كبير على لينك واحد (أكتر من 10 أصناف أو لينك أطول من 64 حرف). قلّل الأصناف.';
+    });
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.dataset.inc){var l=window.KokiCart.lines().find(function(x){return String(x.id)===t.dataset.inc});window.KokiCart.setQty(t.dataset.inc,(l?l.qty:0)+1);render()}
+    else if(t.dataset.dec){var l2=window.KokiCart.lines().find(function(x){return String(x.id)===t.dataset.dec});window.KokiCart.setQty(t.dataset.dec,(l2?l2.qty:0)-1);render()}
+    else if(t.dataset.rm){window.KokiCart.remove(t.dataset.rm);render()}
+  });
+  copyEl.addEventListener('click',function(){
+    var lines=window.KokiCart.lines(), txt='طلب حكايات كوكي
+';
+    lines.forEach(function(l){txt+='• '+l.name+' ×'+l.qty+' = '+(l.price*l.qty)+' ج.م
+'});
+    txt+='الإجمالي: '+window.KokiCart.total()+' ج.م
+';
+    txt+='الاسم: '+(document.getElementById('nm').value||'—')+'
+';
+    txt+='التليفون: '+(document.getElementById('ph').value||'—')+'
+';
+    txt+='العنوان: '+(document.getElementById('ad').value||'—');
+    navigator.clipboard.writeText(txt).then(function(){copyEl.textContent='✓ اتنسخ — الصقه في البوت';setTimeout(function(){copyEl.textContent='انسخ ملخص الطلب'},2000)});
+  });
+  render();
+})();
+</script>
+
+<footer><div class="wrap">
+<div><strong>حكايات كوكي</strong><br>قصص وأنشطة وألعاب للأطفال — ملفات PDF تتطبع في البيت.</div>
+<div>الطلب على تليجرام: <a href="https://t.me/HakayatKokiOrdersBot">@HakayatKokiOrdersBot</a><br>الدفع فودافون كاش بعد تأكيد الطلب.</div>
+<div>لو الطلب ماوصلش أو فيه مشكلة: <a href="/guarantee-faq/">الضمان والتسليم والأسئلة الشائعة</a></div>
+</div></footer>
+</body>
+</html>
