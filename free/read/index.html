@@ -34,7 +34,7 @@ body{background:#20211f;color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kuf
 </head>
 <body>
 <div class="top">
-  <a href="/free/">→ رجوع</a>
+  <a href="/free/" id="bk">→ رجوع</a>
   <span class="name" id="nm">الملف</span>
   <a class="dl" id="dl" href="#" download>حمّل</a>
 </div>
@@ -55,7 +55,11 @@ var DOCS={
   colour:{t:'ورقة تلوين «بدر وأمه»',n:1,f:'/free/badr-colouring-sheet.pdf',p:'/free/read/colour/p-',ext:'.jpg'},
   clock:{t:'الساعة — الصف الأول (كتاب الوقت كامل)',n:44,f:'/free/clock-grade1-book.pdf',p:'/free/read/clock/p-',ext:'.jpg'}
 };
-var key=(new URLSearchParams(location.search).get('doc')||'book');
+var qs=new URLSearchParams(location.search);
+var SLUGS={ 'science-g1':1,'discovery-g1':1,'arabic-g1':1,'english-g1':1,'tawleel-huruf':1,'tawleel-arqam':1,'tawleel-badr':1,'tawleel-hayawanat':1 };
+var qdoc=qs.get('doc')||'';
+if(SLUGS[qdoc]){var qp=qs.get('p');location.replace('/free/read/'+qdoc+'/'+(qp?('?p='+qp):''));}
+var key=(qs.get('doc')||'book');
 if(!DOCS[key]) key='book';
 var d=DOCS[key],i=1;
 var img=document.getElementById('pg'),cnt=document.getElementById('cnt'),prev=document.getElementById('prev'),next=document.getElementById('next');
@@ -83,6 +87,10 @@ img.addEventListener('touchend',function(e){
   x0=null;y0=null;
 },{passive:true});
 document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i+1);if(e.key==='ArrowRight')show(i-1);});
+var bk=document.getElementById('bk');
+bk.addEventListener('click',function(e){
+  if(window.self!==window.top){e.preventDefault();try{parent.postMessage({type:'koki:close-reader'},'*');}catch(_){}}
+});
 var start=parseInt(new URLSearchParams(location.search).get('p')||'1',10)||1;
 show(start);
 </script>
